@@ -1,0 +1,411 @@
+{
+  "schema": 1,
+  "updated": "2026-12-17",
+  "rate_alerts": {
+    "gold_pct": 1.0,
+    "usd_pkr": 0.5,
+    "petrol_pkr": 1.0
+  },
+  "ads": {
+    "interstitial_gap_minutes": 10
+  },
+  "electricity": [
+    {
+      "id": "lesco",
+      "name": {
+        "en": "LESCO",
+        "ur": "LESCO"
+      },
+      "full_name": "Lahore Electric Supply Company",
+      "bill_url": "https://bill.pitc.com.pk/lescobill/general",
+      "ref_param": "refno",
+      "ref_digits": 0,
+      "logo": "https://cdn.jsdelivr.net/gh/BrixoByte/sabgo-data@main/logos/lesco.png"
+    },
+    {
+      "id": "gepco",
+      "name": {
+        "en": "GEPCO",
+        "ur": "GEPCO"
+      },
+      "full_name": "Gujranwala Electric Power Company",
+      "bill_url": "https://bill.pitc.com.pk/gepcobill/general",
+      "ref_param": "refno",
+      "ref_digits": 0,
+      "logo": "https://cdn.jsdelivr.net/gh/BrixoByte/sabgo-data@main/logos/gepco.png"
+    },
+    {
+      "id": "fesco",
+      "name": {
+        "en": "FESCO",
+        "ur": "FESCO"
+      },
+      "full_name": "Faisalabad Electric Supply Company",
+      "bill_url": "https://bill.pitc.com.pk/fescobill/general",
+      "ref_param": "refno",
+      "ref_digits": 0,
+      "logo": "https://cdn.jsdelivr.net/gh/BrixoByte/sabgo-data@main/logos/fesco.png"
+    },
+    {
+      "id": "iesco",
+      "name": {
+        "en": "IESCO",
+        "ur": "IESCO"
+      },
+      "full_name": "Islamabad Electric Supply Company",
+      "bill_url": "https://bill.pitc.com.pk/iescobill/general",
+      "ref_param": "refno",
+      "ref_digits": 0,
+      "logo": "https://cdn.jsdelivr.net/gh/BrixoByte/sabgo-data@main/logos/iesco.png"
+    },
+    {
+      "id": "mepco",
+      "name": {
+        "en": "MEPCO",
+        "ur": "MEPCO"
+      },
+      "full_name": "Multan Electric Power Company",
+      "bill_url": "https://bill.pitc.com.pk/mepcobill/general",
+      "ref_param": "refno",
+      "ref_digits": 0,
+      "note": {
+        "en": "Reference number is printed on your bill.",
+        "ur": "ریفرنس نمبر آپ کے بل پر لکھا ہوتا ہے۔"
+      },
+      "logo": "https://cdn.jsdelivr.net/gh/BrixoByte/sabgo-data@main/logos/mepco.png"
+    },
+    {
+      "id": "pesco",
+      "name": {
+        "en": "PESCO",
+        "ur": "PESCO"
+      },
+      "full_name": "Peshawar Electric Supply Company",
+      "bill_url": "https://bill.pitc.com.pk/pescobill/general",
+      "ref_param": "refno",
+      "ref_digits": 0,
+      "logo": "https://cdn.jsdelivr.net/gh/BrixoByte/sabgo-data@main/logos/pesco.png"
+    },
+    {
+      "id": "hazeco",
+      "name": {
+        "en": "HAZECO",
+        "ur": "HAZECO"
+      },
+      "full_name": "Hazara Electric Supply Company",
+      "bill_url": "https://bill.pitc.com.pk/hazecobill/general",
+      "ref_param": "refno",
+      "ref_digits": 0,
+      "logo": "https://cdn.jsdelivr.net/gh/BrixoByte/sabgo-data@main/logos/hazeco.png"
+    },
+    {
+      "id": "hesco",
+      "name": {
+        "en": "HESCO",
+        "ur": "HESCO"
+      },
+      "full_name": "Hyderabad Electric Supply Company",
+      "bill_url": "https://bill.pitc.com.pk/hescobill/general",
+      "ref_param": "refno",
+      "ref_digits": 0,
+      "logo": "https://cdn.jsdelivr.net/gh/BrixoByte/sabgo-data@main/logos/hesco.png"
+    },
+    {
+      "id": "sepco",
+      "name": {
+        "en": "SEPCO",
+        "ur": "SEPCO"
+      },
+      "full_name": "Sukkur Electric Power Company",
+      "bill_url": "https://bill.pitc.com.pk/sepcobill/general",
+      "ref_param": "refno",
+      "ref_digits": 0,
+      "logo": "https://cdn.jsdelivr.net/gh/BrixoByte/sabgo-data@main/logos/sepco.png"
+    },
+    {
+      "id": "qesco",
+      "name": {
+        "en": "QESCO",
+        "ur": "QESCO"
+      },
+      "full_name": "Quetta Electric Supply Company",
+      "bill_url": "https://bill.pitc.com.pk/qescobill/general",
+      "ref_param": "refno",
+      "ref_digits": 0,
+      "logo": "https://cdn.jsdelivr.net/gh/BrixoByte/sabgo-data@main/logos/qesco.png"
+    },
+    {
+      "id": "tesco",
+      "name": {
+        "en": "TESCO",
+        "ur": "TESCO"
+      },
+      "full_name": "Tribal Electric Supply Company",
+      "bill_url": "https://bill.pitc.com.pk/tescobill/general",
+      "ref_param": "refno",
+      "ref_digits": 0,
+      "logo": "https://cdn.jsdelivr.net/gh/BrixoByte/sabgo-data@main/logos/tesco.png"
+    },
+    {
+      "id": "kelectric",
+      "name": {
+        "en": "K-Electric",
+        "ur": "کے الیکٹرک"
+      },
+      "full_name": "K-Electric",
+      "bill_url": "https://ke.com.pk/bills-e-payments/",
+      "ref_param": "refno",
+      "ref_digits": 13,
+      "logo": "https://cdn.jsdelivr.net/gh/BrixoByte/sabgo-data@main/logos/kelectric.png"
+    }
+  ],
+  "gas": [
+    {
+      "id": "sngpl",
+      "name": {
+        "en": "SNGPL",
+        "ur": "SNGPL"
+      },
+      "full_name": "Sui Northern Gas Pipelines (north)",
+      "bill_url": "https://www.sngpl.com.pk/login.jsp?mdids=85",
+      "ref_param": "",
+      "ref_digits": 0,
+      "logo": "https://cdn.jsdelivr.net/gh/BrixoByte/sabgo-data@main/logos/sngpl.png"
+    },
+    {
+      "id": "ssgc",
+      "name": {
+        "en": "SSGC",
+        "ur": "SSGC"
+      },
+      "full_name": "Sui Southern Gas Company (south)",
+      "bill_url": "https://viewbill.ssgc.com.pk",
+      "ref_param": "",
+      "ref_digits": 0,
+      "logo": "https://cdn.jsdelivr.net/gh/BrixoByte/sabgo-data@main/logos/ssgc.png"
+    }
+  ],
+  "guides": [
+    {
+      "id": "gas",
+      "title": {
+        "en": "Gas bill",
+        "ur": "گیس کا بل"
+      },
+      "summary": {
+        "en": "Gas bills are opened on the official gas company site. Links only — we do not open or pay bills for you.",
+        "ur": "گیس کا بل سرکاری گیس کمپنی کی ویب سائٹ پر کھولا جاتا ہے۔ ہم صرف لنک دیتے ہیں۔"
+      },
+      "steps": [
+        {
+          "en": "Keep your gas consumer number (printed on the bill).",
+          "ur": "اپنا گیس کنزیومر نمبر (بل پر لکھا) تیار رکھیں۔"
+        },
+        {
+          "en": "Open the official company site from the button below.",
+          "ur": "نیچے دیے بٹن سے سرکاری کمپنی کی ویب سائٹ کھولیں۔"
+        },
+        {
+          "en": "Find the bill or payment section and enter your details. A captcha may appear.",
+          "ur": "بل یا ادائیگی کا سیکشن تلاش کریں اور تفصیلات لکھیں۔ کیپچا آ سکتا ہے۔"
+        },
+        {
+          "en": "Pay only through the company site, your bank app, or an official payment partner.",
+          "ur": "ادائیگی صرف کمپنی کی سائٹ، بینک ایپ یا سرکاری ادائیگی پارٹنر کے ذریعے کریں۔"
+        }
+      ],
+      "portal": "gas",
+      "links": [],
+      "saved_input": null,
+      "helpline": null,
+      "source": "SNGPL / SSGC"
+    },
+    {
+      "id": "challan",
+      "title": {
+        "en": "E-challan",
+        "ur": "ای چالان"
+      },
+      "summary": {
+        "en": "Traffic challans issued by police cameras or wardens. Pick your province, then check on its official police portal — free, no account needed.",
+        "ur": "پولیس کیمروں یا وارڈنز کے جاری کردہ ٹریفک چالان۔ اپنا صوبہ منتخب کریں، پھر اس کے سرکاری پولیس پورٹل پر چیک کریں — مفت، اکاؤنٹ درکار نہیں۔"
+      },
+      "steps": [],
+      "portal": "echallan",
+      "links": [],
+      "saved_input": "vehicle",
+      "helpline": null,
+      "source": "PSCA · ITP · Sindh Police TRACS · Peshawar Traffic Police",
+      "punjab_only": true,
+      "providers": [
+        {
+          "id": "psca",
+          "name": {
+            "en": "Punjab",
+            "ur": "پنجاب"
+          },
+          "full_name": "PSCA E-Challan",
+          "bill_url": "https://echallan.psca.gop.pk",
+          "logo": "https://cdn.jsdelivr.net/gh/BrixoByte/sabgo-data@main/logos/psca.png"
+        },
+        {
+          "id": "itp",
+          "name": {
+            "en": "Islamabad",
+            "ur": "اسلام آباد"
+          },
+          "full_name": "Islamabad Traffic Police — E-Challan",
+          "bill_url": "https://traffic.islamabadpolice.gov.pk/Echallan",
+          "note": {
+            "en": "Search by vehicle number or CNIC, written without dashes.",
+            "ur": "گاڑی نمبر یا CNIC بغیر ڈیش کے لکھیں۔"
+          },
+          "logo": "https://cdn.jsdelivr.net/gh/BrixoByte/sabgo-data@main/logos/itp.png"
+        },
+        {
+          "id": "tracs",
+          "name": {
+            "en": "Sindh",
+            "ur": "سندھ"
+          },
+          "full_name": "Sindh Police TRACS — E-Ticket",
+          "bill_url": "https://tracs.sindhpolice.gov.pk",
+          "note": {
+            "en": "Search by registration number, owner CNIC and registered mobile number.",
+            "ur": "رجسٹریشن نمبر، مالک کا CNIC اور رجسٹرڈ موبائل نمبر لکھیں۔"
+          },
+          "logo": "https://cdn.jsdelivr.net/gh/BrixoByte/sabgo-data@main/logos/tracs.png"
+        },
+        {
+          "id": "ptpkp",
+          "name": {
+            "en": "KP (Peshawar)",
+            "ur": "خیبر پختونخوا (پشاور)"
+          },
+          "full_name": "Peshawar Traffic Police — Challan Verification",
+          "bill_url": "https://ptpkp.gov.pk/challan-verification/",
+          "note": {
+            "en": "Search by the challan/ticket number printed on your slip — plate and CNIC search are not available.",
+            "ur": "صرف سلپ پر لکھا چالان/ٹکٹ نمبر لکھ کر تلاش کریں — نمبر پلیٹ یا CNIC سے تلاش دستیاب نہیں۔"
+          }
+        }
+      ]
+    },
+    {
+      "id": "licence",
+      "title": {
+        "en": "DLIMS",
+        "ur": "DLIMS"
+      },
+      "summary": {
+        "en": "Verify a Punjab driving licence in the DLIMS system.",
+        "ur": "DLIMS نظام میں پنجاب کے ڈرائیونگ لائسنس کی تصدیق کریں۔"
+      },
+      "steps": [
+        {
+          "en": "Choose the licence type (regular, international or juvenile).",
+          "ur": "لائسنس کی قسم منتخب کریں (عام، بین الاقوامی یا نابالغ)۔"
+        },
+        {
+          "en": "Enter the CNIC (or passport number) and the licence number printed on the card.",
+          "ur": "CNIC (یا پاسپورٹ نمبر) اور کارڈ پر لکھا لائسنس نمبر لکھیں۔"
+        },
+        {
+          "en": "Answer the simple sum on the page and press Verify.",
+          "ur": "صفحے پر دیا گیا سادہ حساب حل کر کے Verify دبائیں۔"
+        },
+        {
+          "en": "Match the name, category and validity with the card.",
+          "ur": "نام، کیٹیگری اور مدت کارڈ سے ملائیں۔"
+        }
+      ],
+      "portal": "licence",
+      "links": [],
+      "saved_input": null,
+      "helpline": "042-99202892",
+      "source": "DLIMS Punjab",
+      "punjab_only": true,
+      "logo": "https://cdn.jsdelivr.net/gh/BrixoByte/sabgo-data@main/logos/dlims.png",
+      "short": "DLIMS"
+    }
+  ],
+  "helplines": [
+    {
+      "name": {
+        "en": "Police emergency",
+        "ur": "پولیس ایمرجنسی"
+      },
+      "number": "15",
+      "note": {
+        "en": "Emergencies anywhere in Pakistan",
+        "ur": "پاکستان میں کہیں بھی ایمرجنسی"
+      }
+    },
+    {
+      "name": {
+        "en": "Rescue 1122 (Punjab)",
+        "ur": "ریسکیو 1122 (پنجاب)"
+      },
+      "number": "1122",
+      "note": {
+        "en": "Ambulance, rescue and fire in Punjab",
+        "ur": "پنجاب میں ایمبولینس، ریسکیو اور آگ"
+      }
+    },
+    {
+      "name": {
+        "en": "Edhi ambulance",
+        "ur": "ایدھی ایمبولینس"
+      },
+      "number": "115",
+      "note": {
+        "en": "Ambulance service",
+        "ur": "ایمبولینس سروس"
+      }
+    },
+    {
+      "name": {
+        "en": "Fire brigade",
+        "ur": "فائر بریگیڈ"
+      },
+      "number": "16",
+      "note": {
+        "en": "Fire emergencies (where available)",
+        "ur": "آگ کی ایمرجنسی (جہاں دستیاب ہو)"
+      }
+    },
+    {
+      "name": {
+        "en": "Punjab CM helpline",
+        "ur": "وزیرِ اعلیٰ پنجاب ہیلپ لائن"
+      },
+      "number": "1984",
+      "note": {
+        "en": "Complaints about public services in Punjab",
+        "ur": "پنجاب میں سرکاری خدمات کی شکایات"
+      }
+    },
+    {
+      "name": {
+        "en": "Excise & Taxation helpline",
+        "ur": "ایکسائز اینڈ ٹیکسیشن ہیلپ لائن"
+      },
+      "number": "0800-08786",
+      "note": {
+        "en": "Vehicle tax and verification help",
+        "ur": "گاڑی ٹیکس اور تصدیق میں مدد"
+      }
+    },
+    {
+      "name": {
+        "en": "DLIMS (licence) helpline",
+        "ur": "DLIMS (لائسنس) ہیلپ لائن"
+      },
+      "number": "042-99202892",
+      "note": {
+        "en": "Driving licence help (Punjab)",
+        "ur": "ڈرائیونگ لائسنس میں مدد (پنجاب)"
+      }
+    }
+  ]
+}

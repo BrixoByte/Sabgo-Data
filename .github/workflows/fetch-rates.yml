@@ -1,0 +1,39 @@
+name: Fetch rates
+
+on:
+  schedule:
+    - cron: "17 */2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch-rates
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch rates (keeps last-good file if source fails)
+        run: python scripts/fetch_rates.py || echo "Source unavailable; rates.json unchanged"
+
+      - name: Commit if changed
+        run: |
+          if git diff --quiet -- rates.json; then
+            echo "No changes to commit"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add rates.json
+          git commit -m "Update rates $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push

@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "updated_at": "2026-12-17T08:07:07Z",
+  "fetched_at": "2026-12-17T08:07:36Z",
+  "source": {
+    "name": "CROZAX",
+    "url": "https://crozax.com",
+    "terms_url": "https://crozax.com/press#api"
+  },
+  "gold": {
+    "unit": "PKR per tola",
+    "pkr_per_tola": {
+      "24k": 380424,
+      "22k": 348722,
+      "21k": 332871,
+      "18k": 285318
+    }
+  },
+  "silver": {
+    "pkr_per_tola": 4457
+  },
+  "currency": {
+    "usd_interbank": 276.29,
+    "open_market_date": "2026-12-16",
+    "open_market": [
+      {
+        "cur": "USD",
+        "buy": 277.23,
+        "sell": 278.17
+      },
+      {
+        "cur": "EUR",
+        "buy": 299.33,
+        "sell": 302.45
+      },
+      {
+        "cur": "GBP",
+        "buy": 357.02,
+        "sell": 360.88
+      },
+      {
+        "cur": "JPY",
+        "buy": 1.71,
+        "sell": 1.78
+      },
+      {
+        "cur": "AED",
+        "buy": 76.05,
+        "sell": 76.64
+      },
+      {
+        "cur": "SAR",
+        "buy": 74.43,
+        "sell": 74.95
+      }
+    ]
+  },
+  "fuel": {
+    "date": "2026-12-17",
+    "unit": "PKR per litre",
+    "petrol": 306,
+    "diesel": 315
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "updated": "2026-12-17",
+  "note": { "en": "Codes can change. Charges are as published by operators; many apps show the same info free. Confirm with your operator before use.", "ur": "کوڈز تبدیل ہو سکتے ہیں۔ چارجز آپریٹر کی شائع شدہ معلومات کے مطابق ہیں۔ استعمال سے پہلے اپنے آپریٹر سے تصدیق کریں۔" },
+  "operators": [
+    {
+      "id": "jazz",
+      "name": "Jazz",
+      "app": "Jazz World",
+      "codes": [
+        { "purpose": { "en": "Balance", "ur": "بیلنس" }, "code": "*111#", "charge": { "en": "Rs 0.24", "ur": "Rs 0.24" } },
+        { "purpose": { "en": "Remaining MBs / minutes / SMS", "ur": "باقی MBs / منٹس / SMS" }, "code": "", "charge": { "en": "Use the Jazz World app (free)", "ur": "Jazz World ایپ استعمال کریں (مفت)" } }
+      ]
+    },
+    {
+      "id": "zong",
+      "name": "Zong",
+      "app": "My Zong",
+      "codes": [
+        { "purpose": { "en": "Balance", "ur": "بیلنس" }, "code": "*222#", "charge": { "en": "Free / standard rate", "ur": "مفت / معیاری ریٹ" } },
+        { "purpose": { "en": "Remaining MBs", "ur": "باقی MBs" }, "code": "*102#", "charge": { "en": "Rs 0.10 + tax", "ur": "Rs 0.10 + ٹیکس" } }
+      ]
+    },
+    {
+      "id": "ufone",
+      "name": "Ufone",
+      "app": "My Ufone",
+      "codes": [
+        { "purpose": { "en": "Balance", "ur": "بیلنس" }, "code": "*124#", "charge": { "en": "Rs 0.12 + tax", "ur": "Rs 0.12 + ٹیکس" } },
+        { "purpose": { "en": "Remaining MBs / minutes", "ur": "باقی MBs / منٹس" }, "code": "*706#", "charge": { "en": "On some offers", "ur": "کچھ آفرز پر" } }
+      ]
+    },
+    {
+      "id": "telenor",
+      "name": "Telenor",
+      "app": "My Telenor",
+      "codes": [
+        { "purpose": { "en": "Balance", "ur": "بیلنس" }, "code": "*444#", "charge": { "en": "Rs 0.24", "ur": "Rs 0.24" } },
+        { "purpose": { "en": "Remaining internet", "ur": "باقی انٹرنیٹ" }, "code": "*999#", "charge": { "en": "Rs 0.24", "ur": "Rs 0.24" } },
+        { "purpose": { "en": "Remaining minutes", "ur": "باقی منٹس" }, "code": "*222#", "charge": { "en": "Rs 0.24", "ur": "Rs 0.24" } },
+        { "purpose": { "en": "Remaining SMS", "ur": "باقی SMS" }, "code": "*111#", "charge": { "en": "Rs 0.24", "ur": "Rs 0.24" } }
+      ]
+    }
+  ]
+}

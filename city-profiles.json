@@ -1,0 +1,2383 @@
+{
+  "schema": 1,
+  "updated": "2026-12-18",
+  "cities": [
+    {
+      "id": "attock",
+      "name": {
+        "en": "Attock",
+        "ur": "اٹک"
+      },
+      "province": {
+        "en": "Punjab",
+        "ur": "پنجاب"
+      },
+      "profile": "generic",
+      "lat": 33.766,
+      "lon": 72.3609,
+      "weather_note": null,
+      "electricity_id": "iesco",
+      "gas_id": "sngpl",
+      "portals": {
+        "gas": "https://www.sngpl.com.pk/login.jsp?mdids=85",
+        "echallan": "https://echallan.psca.gop.pk",
+        "vehicle": "https://mtmis.excise.punjab.gov.pk",
+        "licence": "https://dlims.punjab.gov.pk/verify",
+        "token": "https://excise.punjab.gov.pk",
+        "rates": "http://amis.pk/Printer.aspx?searchType=1&commodityId=126"
+      },
+      "tagline": {
+        "en": "Gateway to the North",
+        "ur": "Gateway to the North"
+      }
+    },
+    {
+      "id": "bahawalnagar",
+      "name": {
+        "en": "Bahawalnagar",
+        "ur": "بہاولنگر"
+      },
+      "province": {
+        "en": "Punjab",
+        "ur": "پنجاب"
+      },
+      "profile": "generic",
+      "lat": 29.9987,
+      "lon": 73.2536,
+      "weather_note": null,
+      "electricity_id": "mepco",
+      "gas_id": "sngpl",
+      "portals": {
+        "gas": "https://www.sngpl.com.pk/login.jsp?mdids=85",
+        "echallan": "https://echallan.psca.gop.pk",
+        "vehicle": "https://mtmis.excise.punjab.gov.pk",
+        "licence": "https://dlims.punjab.gov.pk/verify",
+        "token": "https://excise.punjab.gov.pk",
+        "rates": "http://amis.pk/Printer.aspx?searchType=1&commodityId=27"
+      }
+    },
+    {
+      "id": "bahawalpur",
+      "name": {
+        "en": "Bahawalpur",
+        "ur": "بہاولپور"
+      },
+      "province": {
+        "en": "Punjab",
+        "ur": "پنجاب"
+      },
+      "profile": "generic",
+      "lat": 29.3956,
+      "lon": 71.6836,
+      "weather_note": null,
+      "electricity_id": "mepco",
+      "gas_id": "sngpl",
+      "portals": {
+        "gas": "https://www.sngpl.com.pk/login.jsp?mdids=85",
+        "echallan": "https://echallan.psca.gop.pk",
+        "vehicle": "https://mtmis.excise.punjab.gov.pk",
+        "licence": "https://dlims.punjab.gov.pk/verify",
+        "token": "https://excise.punjab.gov.pk",
+        "rates": "http://amis.pk/Printer.aspx?searchType=1&commodityId=20"
+      },
+      "tagline": {
+        "en": "City of Nawabs",
+        "ur": "City of Nawabs"
+      }
+    },
+    {
+      "id": "bhakkar",
+      "name": {
+        "en": "Bhakkar",
+        "ur": "بھکر"
+      },
+      "province": {
+        "en": "Punjab",
+        "ur": "پنجاب"
+      },
+      "profile": "generic",
+      "lat": 31.6254,
+      "lon": 71.0655,
+      "weather_note": null,
+      "electricity_id": "fesco",
+      "gas_id": "sngpl",
+      "portals": {
+        "gas": "https://www.sngpl.com.pk/login.jsp?mdids=85",
+        "echallan": "https://echallan.psca.gop.pk",
+        "vehicle": "https://mtmis.excise.punjab.gov.pk",
+        "licence": "https://dlims.punjab.gov.pk/verify",
+        "token": "https://excise.punjab.gov.pk",
+        "rates": "http://amis.pk/Printer.aspx?searchType=1&commodityId=9"
+      }
+    },
+    {
+      "id": "chakwal",
+      "name": {
+        "en": "Chakwal",
+        "ur": "چکوال"
+      },
+      "province": {
+        "en": "Punjab",
+        "ur": "پنجاب"
+      },
+      "profile": "generic",
+      "lat": 32.9328,
+      "lon": 72.863,
+      "weather_note": null,
+      "electricity_id": "iesco",
+      "gas_id": "sngpl",
+      "portals": {
+        "gas": "https://www.sngpl.com.pk/login.jsp?mdids=85",
+        "echallan": "https://echallan.psca.gop.pk",
+        "vehicle": "https://mtmis.excise.punjab.gov.pk",
+        "licence": "https://dlims.punjab.gov.pk/verify",
+        "token": "https://excise.punjab.gov.pk",
+        "rates": "http://amis.pk/Printer.aspx?searchType=1&commodityId=59"
+      },
+      "tagline": {
+        "en": "Land of Kallar Kahar",
+        "ur": "Land of Kallar Kahar"
+      }
+    },
+    {
+      "id": "chiniot",
+      "name": {
+        "en": "Chiniot",
+        "ur": "چنیوٹ"
+      },
+      "province": {
+        "en": "Punjab",
+        "ur": "پنجاب"
+      },
+      "profile": "generic",
+      "lat": 31.72,
+      "lon": 72.9789,
+      "weather_note": null,
+      "electricity_id": "fesco",
+      "gas_id": "sngpl",
+      "portals": {
+        "gas": "https://www.sngpl.com.pk/login.jsp?mdids=85",
+        "echallan": "https://echallan.psca.gop.pk",
+        "vehicle": "https://mtmis.excise.punjab.gov.pk",
+        "licence": "https://dlims.punjab.gov.pk/verify",
+        "token": "https://excise.punjab.gov.pk",
+        "rates": "http://amis.pk/Printer.aspx?searchType=1&commodityId=81"
+      },
+      "tagline": {
+        "en": "City of Woodwork",
+        "ur": "City of Woodwork"
+      }
+    },
+    {
+      "id": "dg-khan",
+      "name": {
+        "en": "Dera Ghazi Khan",
+        "ur": "ڈیرہ غازی خان"
+      },
+      "province": {
+        "en": "Punjab",
+        "ur": "پنجاب"
+      },
+      "profile": "generic",
+      "lat": 30.0561,
+      "lon": 70.6348,
+      "weather_note": null,
+      "electricity_id": "mepco",
+      "gas_id": "sngpl",
+      "portals": {
+        "gas": "https://www.sngpl.com.pk/login.jsp?mdids=85",
+        "echallan": "https://echallan.psca.gop.pk",
+        "vehicle": "https://mtmis.excise.punjab.gov.pk",
+        "licence": "https://dlims.punjab.gov.pk/verify",
+        "token": "https://excise.punjab.gov.pk",
+        "rates": "http://amis.pk/Printer.aspx?searchType=1&commodityId=36"
+      },
+      "tagline": {
+        "en": "Gateway to Balochistan",
+        "ur": "Gateway to Balochistan"
+      }
+    },
+    {
+      "id": "faisalabad",
+      "name": {
+        "en": "Faisalabad",
+        "ur": "فیصل آباد"
+      },
+      "province": {
+        "en": "Punjab",
+        "ur": "پنجاب"
+      },
+      "profile": "generic",
+      "lat": 31.4504,
+      "lon": 73.135,
+      "weather_note": null,
+      "electricity_id": "fesco",
+      "gas_id": "sngpl",
+      "portals": {
+        "gas": "https://www.sngpl.com.pk/login.jsp?mdids=85",
+        "echallan": "https://echallan.psca.gop.pk",
+        "vehicle": "https://mtmis.excise.punjab.gov.pk",
+        "licence": "https://dlims.punjab.gov.pk/verify",
+        "token": "https://excise.punjab.gov.pk",
+        "rates": "http://amis.pk/Printer.aspx?searchType=1&commodityId=2"
+      },
+      "tagline": {
+        "en": "The Manchester of Pakistan",
+        "ur": "The Manchester of Pakistan"
+      }
+    },
+    {
+      "id": "gujranwala",
+      "name": {
+        "en": "Gujranwala",
+        "ur": "گوجرانوالہ"
+      },
+      "province": {
+        "en": "Punjab",
+        "ur": "پنجاب"
+      },
+      "profile": "generic",
+      "lat": 32.1617,
+      "lon": 74.1883,
+      "weather_note": null,
+      "electricity_id": "gepco",
+      "gas_id": "sngpl",
+      "portals": {
+        "gas": "https://www.sngpl.com.pk/login.jsp?mdids=85",
+        "echallan": "https://echallan.psca.gop.pk",
+        "vehicle": "https://mtmis.excise.punjab.gov.pk",
+        "licence": "https://dlims.punjab.gov.pk/verify",
+        "token": "https://excise.punjab.gov.pk",
+        "rates": "http://amis.pk/Printer.aspx?searchType=1&commodityId=3"
+      },
+      "tagline": {
+        "en": "City of Wrestlers",
+        "ur": "City of Wrestlers"
+      }
+    },
+    {
+      "id": "gujrat",
+      "name": {
+        "en": "Gujrat",
+        "ur": "گجرات"
+      },
+      "province": {
+        "en": "Punjab",
+        "ur": "پنجاب"
+      },
+      "profile": "generic",
+      "lat": 32.5737,
+      "lon": 74.0754,
+      "weather_note": null,
+      "electricity_id": "gepco",
+      "gas_id": "sngpl",
+      "portals": {
+        "gas": "https://www.sngpl.com.pk/login.jsp?mdids=85",
+        "echallan": "https://echallan.psca.gop.pk",
+        "vehicle": "https://mtmis.excise.punjab.gov.pk",
+        "licence": "https://dlims.punjab.gov.pk/verify",
+        "token": "https://excise.punjab.gov.pk",
+        "rates": "http://amis.pk/Printer.aspx?searchType=1&commodityId=17"
+      },
+      "tagline": {
+        "en": "City of Fans",
+        "ur": "City of Fans"
+      }
+    },
+    {
+      "id": "hafizabad",
+      "name": {
+        "en": "Hafizabad",
+        "ur": "حافظ آباد"
+      },
+      "province": {
+        "en": "Punjab",
+        "ur": "پنجاب"
+      },
+      "profile": "generic",
+      "lat": 32.071,
+      "lon": 73.688,
+      "weather_note": null,
+      "electricity_id": "gepco",
+      "gas_id": "sngpl",
+      "portals": {
+        "gas": "https://www.sngpl.com.pk/login.jsp?mdids=85",
+        "echallan": "https://echallan.psca.gop.pk",
+        "vehicle": "https://mtmis.excise.punjab.gov.pk",
+        "licence": "https://dlims.punjab.gov.pk/verify",
+        "token": "https://excise.punjab.gov.pk",
+        "rates": "http://amis.pk/Printer.aspx?searchType=1&commodityId=104"
+      },
+      "tagline": {
+        "en": "Rice City of Pakistan",
+        "ur": "Rice City of Pakistan"
+      }
+    },
+    {
+      "id": "jhang",
+      "name": {
+        "en": "Jhang",
+        "ur": "جھنگ"
+      },
+      "province": {
+        "en": "Punjab",
+        "ur": "پنجاب"
+      },
+      "profile": "generic",
+      "lat": 31.2681,
+      "lon": 72.3184,
+      "weather_note": null,
+      "electricity_id": "fesco",
+      "gas_id": "sngpl",
+      "portals": {
+        "gas": "https://www.sngpl.com.pk/login.jsp?mdids=85",
+        "echallan": "https://echallan.psca.gop.pk",
+        "vehicle": "https://mtmis.excise.punjab.gov.pk",
+        "licence": "https://dlims.punjab.gov.pk/verify",
+        "token": "https://excise.punjab.gov.pk",
+        "rates": "http://amis.pk/Printer.aspx?searchType=1&commodityId=64"
+      },
+      "tagline": {
+        "en": "Land of Heer Ranjha",
+        "ur": "Land of Heer Ranjha"
+      }
+    },
+    {
+      "id": "jhelum",
+      "name": {
+        "en": "Jhelum",
+        "ur": "جہلم"
+      },
+      "province": {
+        "en": "Punjab",
+        "ur": "پنجاب"
+      },
+      "profile": "generic",
+      "lat": 32.934,
+      "lon": 73.731,
+      "weather_note": null,
+      "electricity_id": "iesco",
+      "gas_id": "sngpl",
+      "portals": {
+        "gas": "https://www.sngpl.com.pk/login.jsp?mdids=85",
+        "echallan": "https://echallan.psca.gop.pk",
+        "vehicle": "https://mtmis.excise.punjab.gov.pk",
+        "licence": "https://dlims.punjab.gov.pk/verify",
+        "token": "https://excise.punjab.gov.pk",
+        "rates": "http://amis.pk/Printer.aspx?searchType=1&commodityId=60"
+      },
+      "tagline": {
+        "en": "City of Soldiers",
+        "ur": "City of Soldiers"
+      }
+    },
+    {
+      "id": "kasur",
+      "name": {
+        "en": "Kasur",
+        "ur": "قصور"
+      },
+      "province": {
+        "en": "Punjab",
+        "ur": "پنجاب"
+      },
+      "profile": "generic",
+      "lat": 31.1155,
+      "lon": 74.4467,
+      "weather_note": null,
+      "electricity_id": "lesco",
+      "gas_id": "sngpl",
+      "portals": {
+        "gas": "https://www.sngpl.com.pk/login.jsp?mdids=85",
+        "echallan": "https://echallan.psca.gop.pk",
+        "vehicle": "https://mtmis.excise.punjab.gov.pk",
+        "licence": "https://dlims.punjab.gov.pk/verify",
+        "token": "https://excise.punjab.gov.pk",
+        "rates": "http://amis.pk/Printer.aspx?searchType=1&commodityId=1"
+      },
+      "tagline": {
+        "en": "City of Bulleh Shah",
+        "ur": "City of Bulleh Shah"
+      }
+    },
+    {
+      "id": "khanewal",
+      "name": {
+        "en": "Khanewal",
+        "ur": "خانیوال"
+      },
+      "province": {
+        "en": "Punjab",
+        "ur": "پنجاب"
+      },
+      "profile": "generic",
+      "lat": 30.3017,
+      "lon": 71.932,
+      "weather_note": null,
+      "electricity_id": "mepco",
+      "gas_id": "sngpl",
+      "portals": {
+        "gas": "https://www.sngpl.com.pk/login.jsp?mdids=85",
+        "echallan": "https://echallan.psca.gop.pk",
+        "vehicle": "https://mtmis.excise.punjab.gov.pk",
+        "licence": "https://dlims.punjab.gov.pk/verify",
+        "token": "https://excise.punjab.gov.pk",
+        "rates": "http://amis.pk/Printer.aspx?searchType=1&commodityId=18"
+      }
+    },
+    {
+      "id": "lahore",
+      "name": {
+        "en": "Lahore",
+        "ur": "لاہور"
+      },
+      "province": {
+        "en": "Punjab",
+        "ur": "پنجاب"
+      },
+      "profile": "generic",
+      "lat": 31.5204,
+      "lon": 74.3587,
+      "weather_note": null,
+      "electricity_id": "lesco",
+      "gas_id": "sngpl",
+      "portals": {
+        "gas": "https://www.sngpl.com.pk/login.jsp?mdids=85",
+        "echallan": "https://echallan.psca.gop.pk",
+        "vehicle": "https://mtmis.excise.punjab.gov.pk",
+        "licence": "https://dlims.punjab.gov.pk/verify",
+        "token": "https://excise.punjab.gov.pk",
+        "rates": "http://amis.pk/Printer.aspx?searchType=1&commodityId=1"
+      },
+      "tagline": {
+        "en": "Heart of Pakistan",
+        "ur": "Heart of Pakistan"
+      }
+    },
+    {
+      "id": "layyah",
+      "name": {
+        "en": "Layyah",
+        "ur": "لیہ"
+      },
+      "province": {
+        "en": "Punjab",
+        "ur": "پنجاب"
+      },
+      "profile": "generic",
+      "lat": 30.964,
+      "lon": 70.9399,
+      "weather_note": null,
+      "electricity_id": "mepco",
+      "gas_id": "sngpl",
+      "portals": {
+        "gas": "https://www.sngpl.com.pk/login.jsp?mdids=85",
+        "echallan": "https://echallan.psca.gop.pk",
+        "vehicle": "https://mtmis.excise.punjab.gov.pk",
+        "licence": "https://dlims.punjab.gov.pk/verify",
+        "token": "https://excise.punjab.gov.pk",
+        "rates": "http://amis.pk/Printer.aspx?searchType=1&commodityId=16"
+      }
+    },
+    {
+      "id": "lodhran",
+      "name": {
+        "en": "Lodhran",
+        "ur": "لودھراں"
+      },
+      "province": {
+        "en": "Punjab",
+        "ur": "پنجاب"
+      },
+      "profile": "generic",
+      "lat": 29.5405,
+      "lon": 71.6329,
+      "weather_note": null,
+      "electricity_id": "mepco",
+      "gas_id": "sngpl",
+      "portals": {
+        "gas": "https://www.sngpl.com.pk/login.jsp?mdids=85",
+        "echallan": "https://echallan.psca.gop.pk",
+        "vehicle": "https://mtmis.excise.punjab.gov.pk",
+        "licence": "https://dlims.punjab.gov.pk/verify",
+        "token": "https://excise.punjab.gov.pk",
+        "rates": "http://amis.pk/Printer.aspx?searchType=1&commodityId=28"
+      }
+    },
+    {
+      "id": "mandi-bahauddin",
+      "name": {
+        "en": "Mandi Bahauddin",
+        "ur": "منڈی بہاؤ الدین"
+      },
+      "province": {
+        "en": "Punjab",
+        "ur": "پنجاب"
+      },
+      "profile": "generic",
+      "lat": 32.5861,
+      "lon": 73.4917,
+      "weather_note": null,
+      "electricity_id": "gepco",
+      "gas_id": "sngpl",
+      "portals": {
+        "gas": "https://www.sngpl.com.pk/login.jsp?mdids=85",
+        "echallan": "https://echallan.psca.gop.pk",
+        "vehicle": "https://mtmis.excise.punjab.gov.pk",
+        "licence": "https://dlims.punjab.gov.pk/verify",
+        "token": "https://excise.punjab.gov.pk",
+        "rates": "http://amis.pk/Printer.aspx?searchType=1&commodityId=41"
+      }
+    },
+    {
+      "id": "mianwali",
+      "name": {
+        "en": "Mianwali",
+        "ur": "میاںوالی"
+      },
+      "province": {
+        "en": "Punjab",
+        "ur": "پنجاب"
+      },
+      "profile": "generic",
+      "lat": 32.5839,
+      "lon": 71.537,
+      "weather_note": null,
+      "electricity_id": "fesco",
+      "gas_id": "sngpl",
+      "portals": {
+        "gas": "https://www.sngpl.com.pk/login.jsp?mdids=85",
+        "echallan": "https://echallan.psca.gop.pk",
+        "vehicle": "https://mtmis.excise.punjab.gov.pk",
+        "licence": "https://dlims.punjab.gov.pk/verify",
+        "token": "https://excise.punjab.gov.pk",
+        "rates": "http://amis.pk/Printer.aspx?searchType=1&commodityId=62"
+      }
+    },
+    {
+      "id": "multan",
+      "name": {
+        "en": "Multan",
+        "ur": "ملتان"
+      },
+      "province": {
+        "en": "Punjab",
+        "ur": "پنجاب"
+      },
+      "profile": "full",
+      "lat": 30.1575,
+      "lon": 71.5249,
+      "weather_note": null,
+      "electricity_id": "mepco",
+      "gas_id": "sngpl",
+      "portals": {
+        "gas": "https://www.sngpl.com.pk/login.jsp?mdids=85",
+        "echallan": "https://echallan.psca.gop.pk",
+        "vehicle": "https://mtmis.excise.punjab.gov.pk",
+        "licence": "https://dlims.punjab.gov.pk/verify",
+        "token": "https://excise.punjab.gov.pk",
+        "rates": "http://amis.pk/Printer.aspx?searchType=1&commodityId=7"
+      },
+      "tagline": {
+        "en": "City of Saints",
+        "ur": "City of Saints"
+      }
+    },
+    {
+      "id": "murree",
+      "name": {
+        "en": "Murree",
+        "ur": "مری"
+      },
+      "province": {
+        "en": "Punjab",
+        "ur": "پنجاب"
+      },
+      "profile": "generic",
+      "lat": 33.907,
+      "lon": 73.3943,
+      "weather_note": null,
+      "electricity_id": "iesco",
+      "gas_id": "sngpl",
+      "portals": {
+        "gas": "https://www.sngpl.com.pk/login.jsp?mdids=85",
+        "echallan": "https://echallan.psca.gop.pk",
+        "vehicle": "https://mtmis.excise.punjab.gov.pk",
+        "licence": "https://dlims.punjab.gov.pk/verify",
+        "token": "https://excise.punjab.gov.pk",
+        "rates": "http://amis.pk/Printer.aspx?searchType=1&commodityId=6"
+      },
+      "tagline": {
+        "en": "Queen of the Hills",
+        "ur": "Queen of the Hills"
+      }
+    },
+    {
+      "id": "muzaffargarh",
+      "name": {
+        "en": "Muzaffargarh",
+        "ur": "مظفر گڑھ"
+      },
+      "province": {
+        "en": "Punjab",
+        "ur": "پنجاب"
+      },
+      "profile": "generic",
+      "lat": 30.0756,
+      "lon": 71.1933,
+      "weather_note": null,
+      "electricity_id": "mepco",
+      "gas_id": "sngpl",
+      "portals": {
+        "gas": "https://www.sngpl.com.pk/login.jsp?mdids=85",
+        "echallan": "https://echallan.psca.gop.pk",
+        "vehicle": "https://mtmis.excise.punjab.gov.pk",
+        "licence": "https://dlims.punjab.gov.pk/verify",
+        "token": "https://excise.punjab.gov.pk",
+        "rates": "http://amis.pk/Printer.aspx?searchType=1&commodityId=19"
+      }
+    },
+    {
+      "id": "nankana-sahib",
+      "name": {
+        "en": "Nankana Sahib",
+        "ur": "ننکانہ صاحب"
+      },
+      "province": {
+        "en": "Punjab",
+        "ur": "پنجاب"
+      },
+      "profile": "generic",
+      "lat": 31.4492,
+      "lon": 73.7124,
+      "weather_note": null,
+      "electricity_id": "lesco",
+      "gas_id": "sngpl",
+      "portals": {
+        "gas": "https://www.sngpl.com.pk/login.jsp?mdids=85",
+        "echallan": "https://echallan.psca.gop.pk",
+        "vehicle": "https://mtmis.excise.punjab.gov.pk",
+        "licence": "https://dlims.punjab.gov.pk/verify",
+        "token": "https://excise.punjab.gov.pk",
+        "rates": "http://amis.pk/Printer.aspx?searchType=1&commodityId=97"
+      },
+      "tagline": {
+        "en": "Birthplace of Guru Nanak",
+        "ur": "Birthplace of Guru Nanak"
+      }
+    },
+    {
+      "id": "narowal",
+      "name": {
+        "en": "Narowal",
+        "ur": "نارووال"
+      },
+      "province": {
+        "en": "Punjab",
+        "ur": "پنجاب"
+      },
+      "profile": "generic",
+      "lat": 32.101,
+      "lon": 74.873,
+      "weather_note": null,
+      "electricity_id": "gepco",
+      "gas_id": "sngpl",
+      "portals": {
+        "gas": "https://www.sngpl.com.pk/login.jsp?mdids=85",
+        "echallan": "https://echallan.psca.gop.pk",
+        "vehicle": "https://mtmis.excise.punjab.gov.pk",
+        "licence": "https://dlims.punjab.gov.pk/verify",
+        "token": "https://excise.punjab.gov.pk",
+        "rates": "http://amis.pk/Printer.aspx?searchType=1&commodityId=58"
+      }
+    },
+    {
+      "id": "okara",
+      "name": {
+        "en": "Okara",
+        "ur": "اوکاڑہ"
+      },
+      "province": {
+        "en": "Punjab",
+        "ur": "پنجاب"
+      },
+      "profile": "generic",
+      "lat": 30.8081,
+      "lon": 73.4458,
+      "weather_note": null,
+      "electricity_id": "lesco",
+      "gas_id": "sngpl",
+      "portals": {
+        "gas": "https://www.sngpl.com.pk/login.jsp?mdids=85",
+        "echallan": "https://echallan.psca.gop.pk",
+        "vehicle": "https://mtmis.excise.punjab.gov.pk",
+        "licence": "https://dlims.punjab.gov.pk/verify",
+        "token": "https://excise.punjab.gov.pk",
+        "rates": "http://amis.pk/Printer.aspx?searchType=1&commodityId=4"
+      },
+      "tagline": {
+        "en": "Dairy City of Pakistan",
+        "ur": "Dairy City of Pakistan"
+      }
+    },
+    {
+      "id": "pakpattan",
+      "name": {
+        "en": "Pakpattan",
+        "ur": "پاکپتن"
+      },
+      "province": {
+        "en": "Punjab",
+        "ur": "پنجاب"
+      },
+      "profile": "generic",
+      "lat": 30.341,
+      "lon": 73.3869,
+      "weather_note": null,
+      "electricity_id": "mepco",
+      "gas_id": "sngpl",
+      "portals": {
+        "gas": "https://www.sngpl.com.pk/login.jsp?mdids=85",
+        "echallan": "https://echallan.psca.gop.pk",
+        "vehicle": "https://mtmis.excise.punjab.gov.pk",
+        "licence": "https://dlims.punjab.gov.pk/verify",
+        "token": "https://excise.punjab.gov.pk",
+        "rates": "http://amis.pk/Printer.aspx?searchType=1&commodityId=26"
+      },
+      "tagline": {
+        "en": "City of Baba Farid",
+        "ur": "City of Baba Farid"
+      }
+    },
+    {
+      "id": "rahim-yar-khan",
+      "name": {
+        "en": "Rahim Yar Khan",
+        "ur": "رحیم یار خان"
+      },
+      "province": {
+        "en": "Punjab",
+        "ur": "پنجاب"
+      },
+      "profile": "generic",
+      "lat": 28.4202,
+      "lon": 70.2952,
+      "weather_note": null,
+      "electricity_id": "mepco",
+      "gas_id": "sngpl",
+      "portals": {
+        "gas": "https://www.sngpl.com.pk/login.jsp?mdids=85",
+        "echallan": "https://echallan.psca.gop.pk",
+        "vehicle": "https://mtmis.excise.punjab.gov.pk",
+        "licence": "https://dlims.punjab.gov.pk/verify",
+        "token": "https://excise.punjab.gov.pk",
+        "rates": "http://amis.pk/Printer.aspx?searchType=1&commodityId=8"
+      }
+    },
+    {
+      "id": "rajanpur",
+      "name": {
+        "en": "Rajanpur",
+        "ur": "راجن پور"
+      },
+      "province": {
+        "en": "Punjab",
+        "ur": "پنجاب"
+      },
+      "profile": "generic",
+      "lat": 29.1041,
+      "lon": 70.33,
+      "weather_note": null,
+      "electricity_id": "mepco",
+      "gas_id": "sngpl",
+      "portals": {
+        "gas": "https://www.sngpl.com.pk/login.jsp?mdids=85",
+        "echallan": "https://echallan.psca.gop.pk",
+        "vehicle": "https://mtmis.excise.punjab.gov.pk",
+        "licence": "https://dlims.punjab.gov.pk/verify",
+        "token": "https://excise.punjab.gov.pk",
+        "rates": "http://amis.pk/Printer.aspx?searchType=1&commodityId=63"
+      }
+    },
+    {
+      "id": "rawalpindi",
+      "name": {
+        "en": "Rawalpindi",
+        "ur": "راولپنڈی"
+      },
+      "province": {
+        "en": "Punjab",
+        "ur": "پنجاب"
+      },
+      "profile": "generic",
+      "lat": 33.5651,
+      "lon": 73.1569,
+      "weather_note": null,
+      "electricity_id": "iesco",
+      "gas_id": "sngpl",
+      "portals": {
+        "gas": "https://www.sngpl.com.pk/login.jsp?mdids=85",
+        "echallan": "https://echallan.psca.gop.pk",
+        "vehicle": "https://mtmis.excise.punjab.gov.pk",
+        "licence": "https://dlims.punjab.gov.pk/verify",
+        "token": "https://excise.punjab.gov.pk",
+        "rates": "http://amis.pk/Printer.aspx?searchType=1&commodityId=6"
+      },
+      "tagline": {
+        "en": "The Garrison City",
+        "ur": "The Garrison City"
+      }
+    },
+    {
+      "id": "sadiqabad",
+      "name": {
+        "en": "Sadiqabad",
+        "ur": "صادق آباد"
+      },
+      "province": {
+        "en": "Punjab",
+        "ur": "پنجاب"
+      },
+      "profile": "generic",
+      "lat": 28.309,
+      "lon": 70.1292,
+      "weather_note": null,
+      "electricity_id": "mepco",
+      "gas_id": "sngpl",
+      "portals": {
+        "gas": "https://www.sngpl.com.pk/login.jsp?mdids=85",
+        "echallan": "https://echallan.psca.gop.pk",
+        "vehicle": "https://mtmis.excise.punjab.gov.pk",
+        "licence": "https://dlims.punjab.gov.pk/verify",
+        "token": "https://excise.punjab.gov.pk",
+        "rates": "http://amis.pk/Printer.aspx?searchType=1&commodityId=66"
+      }
+    },
+    {
+      "id": "sahiwal",
+      "name": {
+        "en": "Sahiwal",
+        "ur": "ساہیوال"
+      },
+      "province": {
+        "en": "Punjab",
+        "ur": "پنجاب"
+      },
+      "profile": "generic",
+      "lat": 30.6682,
+      "lon": 73.1114,
+      "weather_note": null,
+      "electricity_id": "mepco",
+      "gas_id": "sngpl",
+      "portals": {
+        "gas": "https://www.sngpl.com.pk/login.jsp?mdids=85",
+        "echallan": "https://echallan.psca.gop.pk",
+        "vehicle": "https://mtmis.excise.punjab.gov.pk",
+        "licence": "https://dlims.punjab.gov.pk/verify",
+        "token": "https://excise.punjab.gov.pk",
+        "rates": "http://amis.pk/Printer.aspx?searchType=1&commodityId=13"
+      },
+      "tagline": {
+        "en": "Home of Sahiwal Cattle",
+        "ur": "Home of Sahiwal Cattle"
+      }
+    },
+    {
+      "id": "sargodha",
+      "name": {
+        "en": "Sargodha",
+        "ur": "سرگودھا"
+      },
+      "province": {
+        "en": "Punjab",
+        "ur": "پنجاب"
+      },
+      "profile": "generic",
+      "lat": 32.0836,
+      "lon": 72.6711,
+      "weather_note": null,
+      "electricity_id": "fesco",
+      "gas_id": "sngpl",
+      "portals": {
+        "gas": "https://www.sngpl.com.pk/login.jsp?mdids=85",
+        "echallan": "https://echallan.psca.gop.pk",
+        "vehicle": "https://mtmis.excise.punjab.gov.pk",
+        "licence": "https://dlims.punjab.gov.pk/verify",
+        "token": "https://excise.punjab.gov.pk",
+        "rates": "http://amis.pk/Printer.aspx?searchType=1&commodityId=5"
+      },
+      "tagline": {
+        "en": "City of Eagles",
+        "ur": "City of Eagles"
+      }
+    },
+    {
+      "id": "sheikhupura",
+      "name": {
+        "en": "Sheikhupura",
+        "ur": "شیخوپورہ"
+      },
+      "province": {
+        "en": "Punjab",
+        "ur": "پنجاب"
+      },
+      "profile": "generic",
+      "lat": 31.7167,
+      "lon": 73.985,
+      "weather_note": null,
+      "electricity_id": "lesco",
+      "gas_id": "sngpl",
+      "portals": {
+        "gas": "https://www.sngpl.com.pk/login.jsp?mdids=85",
+        "echallan": "https://echallan.psca.gop.pk",
+        "vehicle": "https://mtmis.excise.punjab.gov.pk",
+        "licence": "https://dlims.punjab.gov.pk/verify",
+        "token": "https://excise.punjab.gov.pk",
+        "rates": "http://amis.pk/Printer.aspx?searchType=1&commodityId=78"
+      },
+      "tagline": {
+        "en": "Home of Hiran Minar",
+        "ur": "Home of Hiran Minar"
+      }
+    },
+    {
+      "id": "sialkot",
+      "name": {
+        "en": "Sialkot",
+        "ur": "سیالکوٹ"
+      },
+      "province": {
+        "en": "Punjab",
+        "ur": "پنجاب"
+      },
+      "profile": "generic",
+      "lat": 32.4945,
+      "lon": 74.5229,
+      "weather_note": null,
+      "electricity_id": "gepco",
+      "gas_id": "sngpl",
+      "portals": {
+        "gas": "https://www.sngpl.com.pk/login.jsp?mdids=85",
+        "echallan": "https://echallan.psca.gop.pk",
+        "vehicle": "https://mtmis.excise.punjab.gov.pk",
+        "licence": "https://dlims.punjab.gov.pk/verify",
+        "token": "https://excise.punjab.gov.pk",
+        "rates": "http://amis.pk/Printer.aspx?searchType=1&commodityId=57"
+      },
+      "tagline": {
+        "en": "City of Iqbal",
+        "ur": "City of Iqbal"
+      }
+    },
+    {
+      "id": "taxila",
+      "name": {
+        "en": "Taxila",
+        "ur": "ٹیکسلا"
+      },
+      "province": {
+        "en": "Punjab",
+        "ur": "پنجاب"
+      },
+      "profile": "generic",
+      "lat": 33.7461,
+      "lon": 72.8397,
+      "weather_note": null,
+      "electricity_id": "iesco",
+      "gas_id": "sngpl",
+      "portals": {
+        "gas": "https://www.sngpl.com.pk/login.jsp?mdids=85",
+        "echallan": "https://echallan.psca.gop.pk",
+        "vehicle": "https://mtmis.excise.punjab.gov.pk",
+        "licence": "https://dlims.punjab.gov.pk/verify",
+        "token": "https://excise.punjab.gov.pk",
+        "rates": "http://amis.pk/Printer.aspx?searchType=1&commodityId=6"
+      },
+      "tagline": {
+        "en": "City of Gandhara",
+        "ur": "City of Gandhara"
+      }
+    },
+    {
+      "id": "toba-tek-singh",
+      "name": {
+        "en": "Toba Tek Singh",
+        "ur": "ٹوبہ ٹیک سنگھ"
+      },
+      "province": {
+        "en": "Punjab",
+        "ur": "پنجاب"
+      },
+      "profile": "generic",
+      "lat": 30.9712,
+      "lon": 72.4827,
+      "weather_note": null,
+      "electricity_id": "fesco",
+      "gas_id": "sngpl",
+      "portals": {
+        "gas": "https://www.sngpl.com.pk/login.jsp?mdids=85",
+        "echallan": "https://echallan.psca.gop.pk",
+        "vehicle": "https://mtmis.excise.punjab.gov.pk",
+        "licence": "https://dlims.punjab.gov.pk/verify",
+        "token": "https://excise.punjab.gov.pk",
+        "rates": "http://amis.pk/Printer.aspx?searchType=1&commodityId=21"
+      },
+      "tagline": {
+        "en": "City of Hockey",
+        "ur": "City of Hockey"
+      }
+    },
+    {
+      "id": "vehari",
+      "name": {
+        "en": "Vehari",
+        "ur": "وہاڑی"
+      },
+      "province": {
+        "en": "Punjab",
+        "ur": "پنجاب"
+      },
+      "profile": "generic",
+      "lat": 30.0419,
+      "lon": 72.3547,
+      "weather_note": null,
+      "electricity_id": "mepco",
+      "gas_id": "sngpl",
+      "portals": {
+        "gas": "https://www.sngpl.com.pk/login.jsp?mdids=85",
+        "echallan": "https://echallan.psca.gop.pk",
+        "vehicle": "https://mtmis.excise.punjab.gov.pk",
+        "licence": "https://dlims.punjab.gov.pk/verify",
+        "token": "https://excise.punjab.gov.pk",
+        "rates": "http://amis.pk/Printer.aspx?searchType=1&commodityId=14"
+      },
+      "tagline": {
+        "en": "City of Cotton",
+        "ur": "City of Cotton"
+      }
+    },
+    {
+      "id": "badin",
+      "name": {
+        "en": "Badin",
+        "ur": "بدین"
+      },
+      "province": {
+        "en": "Sindh",
+        "ur": "سندھ"
+      },
+      "profile": "generic",
+      "lat": 24.656,
+      "lon": 68.837,
+      "weather_note": null,
+      "electricity_id": "hesco",
+      "gas_id": "ssgc",
+      "portals": {
+        "gas": "https://viewbill.ssgc.com.pk",
+        "echallan": "https://www.pakistan.gov.pk",
+        "vehicle": "https://www.pakistan.gov.pk",
+        "licence": "https://www.pakistan.gov.pk",
+        "token": "https://www.pakistan.gov.pk"
+      }
+    },
+    {
+      "id": "dadu",
+      "name": {
+        "en": "Dadu",
+        "ur": "دادو"
+      },
+      "province": {
+        "en": "Sindh",
+        "ur": "سندھ"
+      },
+      "profile": "generic",
+      "lat": 26.7329,
+      "lon": 67.7763,
+      "weather_note": null,
+      "electricity_id": "sepco",
+      "gas_id": "ssgc",
+      "portals": {
+        "gas": "https://viewbill.ssgc.com.pk",
+        "echallan": "https://www.pakistan.gov.pk",
+        "vehicle": "https://www.pakistan.gov.pk",
+        "licence": "https://www.pakistan.gov.pk",
+        "token": "https://www.pakistan.gov.pk"
+      }
+    },
+    {
+      "id": "hyderabad",
+      "name": {
+        "en": "Hyderabad",
+        "ur": "حیدرآباد"
+      },
+      "province": {
+        "en": "Sindh",
+        "ur": "سندھ"
+      },
+      "profile": "generic",
+      "lat": 25.396,
+      "lon": 68.3578,
+      "weather_note": null,
+      "electricity_id": "hesco",
+      "gas_id": "ssgc",
+      "portals": {
+        "gas": "https://viewbill.ssgc.com.pk",
+        "echallan": "https://www.pakistan.gov.pk",
+        "vehicle": "https://www.pakistan.gov.pk",
+        "licence": "https://www.pakistan.gov.pk",
+        "token": "https://www.pakistan.gov.pk"
+      },
+      "tagline": {
+        "en": "City of Windcatchers",
+        "ur": "City of Windcatchers"
+      }
+    },
+    {
+      "id": "jacobabad",
+      "name": {
+        "en": "Jacobabad",
+        "ur": "جیکب آباد"
+      },
+      "province": {
+        "en": "Sindh",
+        "ur": "سندھ"
+      },
+      "profile": "generic",
+      "lat": 28.281,
+      "lon": 68.437,
+      "weather_note": null,
+      "electricity_id": "sepco",
+      "gas_id": "ssgc",
+      "portals": {
+        "gas": "https://viewbill.ssgc.com.pk",
+        "echallan": "https://www.pakistan.gov.pk",
+        "vehicle": "https://www.pakistan.gov.pk",
+        "licence": "https://www.pakistan.gov.pk",
+        "token": "https://www.pakistan.gov.pk"
+      }
+    },
+    {
+      "id": "karachi",
+      "name": {
+        "en": "Karachi",
+        "ur": "کراچی"
+      },
+      "province": {
+        "en": "Sindh",
+        "ur": "سندھ"
+      },
+      "profile": "generic",
+      "lat": 24.8607,
+      "lon": 67.0011,
+      "weather_note": null,
+      "electricity_id": "kelectric",
+      "gas_id": "ssgc",
+      "portals": {
+        "gas": "https://viewbill.ssgc.com.pk",
+        "echallan": "https://www.pakistan.gov.pk",
+        "vehicle": "https://www.pakistan.gov.pk",
+        "licence": "https://www.pakistan.gov.pk",
+        "token": "https://www.pakistan.gov.pk"
+      },
+      "tagline": {
+        "en": "City of Lights",
+        "ur": "City of Lights"
+      }
+    },
+    {
+      "id": "khairpur",
+      "name": {
+        "en": "Khairpur",
+        "ur": "خیرپور"
+      },
+      "province": {
+        "en": "Sindh",
+        "ur": "سندھ"
+      },
+      "profile": "generic",
+      "lat": 27.5295,
+      "lon": 68.7592,
+      "weather_note": null,
+      "electricity_id": "sepco",
+      "gas_id": "ssgc",
+      "portals": {
+        "gas": "https://viewbill.ssgc.com.pk",
+        "echallan": "https://www.pakistan.gov.pk",
+        "vehicle": "https://www.pakistan.gov.pk",
+        "licence": "https://www.pakistan.gov.pk",
+        "token": "https://www.pakistan.gov.pk"
+      },
+      "tagline": {
+        "en": "City of Dates",
+        "ur": "City of Dates"
+      }
+    },
+    {
+      "id": "larkana",
+      "name": {
+        "en": "Larkana",
+        "ur": "لاڑکانہ"
+      },
+      "province": {
+        "en": "Sindh",
+        "ur": "سندھ"
+      },
+      "profile": "generic",
+      "lat": 27.557,
+      "lon": 68.212,
+      "weather_note": null,
+      "electricity_id": "sepco",
+      "gas_id": "ssgc",
+      "portals": {
+        "gas": "https://viewbill.ssgc.com.pk",
+        "echallan": "https://www.pakistan.gov.pk",
+        "vehicle": "https://www.pakistan.gov.pk",
+        "licence": "https://www.pakistan.gov.pk",
+        "token": "https://www.pakistan.gov.pk"
+      },
+      "tagline": {
+        "en": "Land of Mohenjo-daro",
+        "ur": "Land of Mohenjo-daro"
+      }
+    },
+    {
+      "id": "mirpurkhas",
+      "name": {
+        "en": "Mirpurkhas",
+        "ur": "میرپورخاص"
+      },
+      "province": {
+        "en": "Sindh",
+        "ur": "سندھ"
+      },
+      "profile": "generic",
+      "lat": 25.526,
+      "lon": 69.011,
+      "weather_note": null,
+      "electricity_id": "hesco",
+      "gas_id": "ssgc",
+      "portals": {
+        "gas": "https://viewbill.ssgc.com.pk",
+        "echallan": "https://www.pakistan.gov.pk",
+        "vehicle": "https://www.pakistan.gov.pk",
+        "licence": "https://www.pakistan.gov.pk",
+        "token": "https://www.pakistan.gov.pk"
+      },
+      "tagline": {
+        "en": "City of Mangoes",
+        "ur": "City of Mangoes"
+      }
+    },
+    {
+      "id": "mithi",
+      "name": {
+        "en": "Mithi",
+        "ur": "مٹھی"
+      },
+      "province": {
+        "en": "Sindh",
+        "ur": "سندھ"
+      },
+      "profile": "generic",
+      "lat": 24.744,
+      "lon": 69.798,
+      "weather_note": null,
+      "electricity_id": "hesco",
+      "gas_id": "ssgc",
+      "portals": {
+        "gas": "https://viewbill.ssgc.com.pk",
+        "echallan": "https://www.pakistan.gov.pk",
+        "vehicle": "https://www.pakistan.gov.pk",
+        "licence": "https://www.pakistan.gov.pk",
+        "token": "https://www.pakistan.gov.pk"
+      },
+      "tagline": {
+        "en": "Heart of Thar",
+        "ur": "Heart of Thar"
+      }
+    },
+    {
+      "id": "nawabshah",
+      "name": {
+        "en": "Shaheed Benazirabad",
+        "ur": "شہید بینظیرآباد"
+      },
+      "province": {
+        "en": "Sindh",
+        "ur": "سندھ"
+      },
+      "profile": "generic",
+      "lat": 26.2442,
+      "lon": 68.41,
+      "weather_note": null,
+      "electricity_id": "sepco",
+      "gas_id": "ssgc",
+      "portals": {
+        "gas": "https://viewbill.ssgc.com.pk",
+        "echallan": "https://www.pakistan.gov.pk",
+        "vehicle": "https://www.pakistan.gov.pk",
+        "licence": "https://www.pakistan.gov.pk",
+        "token": "https://www.pakistan.gov.pk"
+      }
+    },
+    {
+      "id": "shikarpur",
+      "name": {
+        "en": "Shikarpur",
+        "ur": "شکارپور"
+      },
+      "province": {
+        "en": "Sindh",
+        "ur": "سندھ"
+      },
+      "profile": "generic",
+      "lat": 27.9556,
+      "lon": 68.6382,
+      "weather_note": null,
+      "electricity_id": "sepco",
+      "gas_id": "ssgc",
+      "portals": {
+        "gas": "https://viewbill.ssgc.com.pk",
+        "echallan": "https://www.pakistan.gov.pk",
+        "vehicle": "https://www.pakistan.gov.pk",
+        "licence": "https://www.pakistan.gov.pk",
+        "token": "https://www.pakistan.gov.pk"
+      }
+    },
+    {
+      "id": "sukkur",
+      "name": {
+        "en": "Sukkur",
+        "ur": "سکھر"
+      },
+      "province": {
+        "en": "Sindh",
+        "ur": "سندھ"
+      },
+      "profile": "generic",
+      "lat": 27.7052,
+      "lon": 68.8574,
+      "weather_note": null,
+      "electricity_id": "sepco",
+      "gas_id": "ssgc",
+      "portals": {
+        "gas": "https://viewbill.ssgc.com.pk",
+        "echallan": "https://www.pakistan.gov.pk",
+        "vehicle": "https://www.pakistan.gov.pk",
+        "licence": "https://www.pakistan.gov.pk",
+        "token": "https://www.pakistan.gov.pk"
+      },
+      "tagline": {
+        "en": "Gateway of Sindh",
+        "ur": "Gateway of Sindh"
+      }
+    },
+    {
+      "id": "thatta",
+      "name": {
+        "en": "Thatta",
+        "ur": "ٹھٹھہ"
+      },
+      "province": {
+        "en": "Sindh",
+        "ur": "سندھ"
+      },
+      "profile": "generic",
+      "lat": 24.7475,
+      "lon": 67.9234,
+      "weather_note": null,
+      "electricity_id": "hesco",
+      "gas_id": "ssgc",
+      "portals": {
+        "gas": "https://viewbill.ssgc.com.pk",
+        "echallan": "https://www.pakistan.gov.pk",
+        "vehicle": "https://www.pakistan.gov.pk",
+        "licence": "https://www.pakistan.gov.pk",
+        "token": "https://www.pakistan.gov.pk"
+      },
+      "tagline": {
+        "en": "City of Makli",
+        "ur": "City of Makli"
+      }
+    },
+    {
+      "id": "umerkot",
+      "name": {
+        "en": "Umerkot",
+        "ur": "عمرکوٹ"
+      },
+      "province": {
+        "en": "Sindh",
+        "ur": "سندھ"
+      },
+      "profile": "generic",
+      "lat": 25.3616,
+      "lon": 69.737,
+      "weather_note": null,
+      "electricity_id": "hesco",
+      "gas_id": "ssgc",
+      "portals": {
+        "gas": "https://viewbill.ssgc.com.pk",
+        "echallan": "https://www.pakistan.gov.pk",
+        "vehicle": "https://www.pakistan.gov.pk",
+        "licence": "https://www.pakistan.gov.pk",
+        "token": "https://www.pakistan.gov.pk"
+      },
+      "tagline": {
+        "en": "Birthplace of Akbar the Great",
+        "ur": "Birthplace of Akbar the Great"
+      }
+    },
+    {
+      "id": "abbottabad",
+      "name": {
+        "en": "Abbottabad",
+        "ur": "ایبٹ آباد"
+      },
+      "province": {
+        "en": "Khyber Pakhtunkhwa",
+        "ur": "خیبر پختونخوا"
+      },
+      "profile": "generic",
+      "lat": 34.1688,
+      "lon": 73.2215,
+      "weather_note": null,
+      "electricity_id": "hazeco",
+      "gas_id": "sngpl",
+      "portals": {
+        "gas": "https://www.sngpl.com.pk/login.jsp?mdids=85",
+        "echallan": "https://www.pakistan.gov.pk",
+        "vehicle": "https://www.pakistan.gov.pk",
+        "licence": "https://www.pakistan.gov.pk",
+        "token": "https://www.pakistan.gov.pk"
+      },
+      "tagline": {
+        "en": "City of Pines",
+        "ur": "City of Pines"
+      }
+    },
+    {
+      "id": "bannu",
+      "name": {
+        "en": "Bannu",
+        "ur": "بنوں"
+      },
+      "province": {
+        "en": "Khyber Pakhtunkhwa",
+        "ur": "خیبر پختونخوا"
+      },
+      "profile": "generic",
+      "lat": 32.9889,
+      "lon": 70.6044,
+      "weather_note": null,
+      "electricity_id": "pesco",
+      "gas_id": "sngpl",
+      "portals": {
+        "gas": "https://www.sngpl.com.pk/login.jsp?mdids=85",
+        "echallan": "https://www.pakistan.gov.pk",
+        "vehicle": "https://www.pakistan.gov.pk",
+        "licence": "https://www.pakistan.gov.pk",
+        "token": "https://www.pakistan.gov.pk"
+      }
+    },
+    {
+      "id": "charsadda",
+      "name": {
+        "en": "Charsadda",
+        "ur": "چارسدہ"
+      },
+      "province": {
+        "en": "Khyber Pakhtunkhwa",
+        "ur": "خیبر پختونخوا"
+      },
+      "profile": "generic",
+      "lat": 34.1453,
+      "lon": 71.7308,
+      "weather_note": null,
+      "electricity_id": "pesco",
+      "gas_id": "sngpl",
+      "portals": {
+        "gas": "https://www.sngpl.com.pk/login.jsp?mdids=85",
+        "echallan": "https://www.pakistan.gov.pk",
+        "vehicle": "https://www.pakistan.gov.pk",
+        "licence": "https://www.pakistan.gov.pk",
+        "token": "https://www.pakistan.gov.pk"
+      }
+    },
+    {
+      "id": "chitral",
+      "name": {
+        "en": "Chitral",
+        "ur": "چترال"
+      },
+      "province": {
+        "en": "Khyber Pakhtunkhwa",
+        "ur": "خیبر پختونخوا"
+      },
+      "profile": "generic",
+      "lat": 35.851,
+      "lon": 71.7864,
+      "weather_note": null,
+      "electricity_id": "pesco",
+      "gas_id": "",
+      "portals": {
+        "gas": "https://www.sngpl.com.pk/login.jsp?mdids=85",
+        "echallan": "https://www.pakistan.gov.pk",
+        "vehicle": "https://www.pakistan.gov.pk",
+        "licence": "https://www.pakistan.gov.pk",
+        "token": "https://www.pakistan.gov.pk"
+      },
+      "tagline": {
+        "en": "Jewel of the Hindu Kush",
+        "ur": "Jewel of the Hindu Kush"
+      }
+    },
+    {
+      "id": "di-khan",
+      "name": {
+        "en": "Dera Ismail Khan",
+        "ur": "ڈیرہ اسماعیل خان"
+      },
+      "province": {
+        "en": "Khyber Pakhtunkhwa",
+        "ur": "خیبر پختونخوا"
+      },
+      "profile": "generic",
+      "lat": 31.8327,
+      "lon": 70.9025,
+      "weather_note": null,
+      "electricity_id": "pesco",
+      "gas_id": "sngpl",
+      "portals": {
+        "gas": "https://www.sngpl.com.pk/login.jsp?mdids=85",
+        "echallan": "https://www.pakistan.gov.pk",
+        "vehicle": "https://www.pakistan.gov.pk",
+        "licence": "https://www.pakistan.gov.pk",
+        "token": "https://www.pakistan.gov.pk"
+      }
+    },
+    {
+      "id": "haripur",
+      "name": {
+        "en": "Haripur",
+        "ur": "ہری پور"
+      },
+      "province": {
+        "en": "Khyber Pakhtunkhwa",
+        "ur": "خیبر پختونخوا"
+      },
+      "profile": "generic",
+      "lat": 33.9946,
+      "lon": 72.9342,
+      "weather_note": null,
+      "electricity_id": "hazeco",
+      "gas_id": "sngpl",
+      "portals": {
+        "gas": "https://www.sngpl.com.pk/login.jsp?mdids=85",
+        "echallan": "https://www.pakistan.gov.pk",
+        "vehicle": "https://www.pakistan.gov.pk",
+        "licence": "https://www.pakistan.gov.pk",
+        "token": "https://www.pakistan.gov.pk"
+      }
+    },
+    {
+      "id": "kohat",
+      "name": {
+        "en": "Kohat",
+        "ur": "کوہاٹ"
+      },
+      "province": {
+        "en": "Khyber Pakhtunkhwa",
+        "ur": "خیبر پختونخوا"
+      },
+      "profile": "generic",
+      "lat": 33.5869,
+      "lon": 71.4414,
+      "weather_note": null,
+      "electricity_id": "pesco",
+      "gas_id": "sngpl",
+      "portals": {
+        "gas": "https://www.sngpl.com.pk/login.jsp?mdids=85",
+        "echallan": "https://www.pakistan.gov.pk",
+        "vehicle": "https://www.pakistan.gov.pk",
+        "licence": "https://www.pakistan.gov.pk",
+        "token": "https://www.pakistan.gov.pk"
+      }
+    },
+    {
+      "id": "mansehra",
+      "name": {
+        "en": "Mansehra",
+        "ur": "مانسہرہ"
+      },
+      "province": {
+        "en": "Khyber Pakhtunkhwa",
+        "ur": "خیبر پختونخوا"
+      },
+      "profile": "generic",
+      "lat": 34.333,
+      "lon": 73.197,
+      "weather_note": null,
+      "electricity_id": "hazeco",
+      "gas_id": "sngpl",
+      "portals": {
+        "gas": "https://www.sngpl.com.pk/login.jsp?mdids=85",
+        "echallan": "https://www.pakistan.gov.pk",
+        "vehicle": "https://www.pakistan.gov.pk",
+        "licence": "https://www.pakistan.gov.pk",
+        "token": "https://www.pakistan.gov.pk"
+      },
+      "tagline": {
+        "en": "Gateway to Kaghan Valley",
+        "ur": "Gateway to Kaghan Valley"
+      }
+    },
+    {
+      "id": "mardan",
+      "name": {
+        "en": "Mardan",
+        "ur": "مردان"
+      },
+      "province": {
+        "en": "Khyber Pakhtunkhwa",
+        "ur": "خیبر پختونخوا"
+      },
+      "profile": "generic",
+      "lat": 34.1986,
+      "lon": 72.0458,
+      "weather_note": null,
+      "electricity_id": "pesco",
+      "gas_id": "sngpl",
+      "portals": {
+        "gas": "https://www.sngpl.com.pk/login.jsp?mdids=85",
+        "echallan": "https://www.pakistan.gov.pk",
+        "vehicle": "https://www.pakistan.gov.pk",
+        "licence": "https://www.pakistan.gov.pk",
+        "token": "https://www.pakistan.gov.pk"
+      }
+    },
+    {
+      "id": "mingora",
+      "name": {
+        "en": "Mingora (Swat)",
+        "ur": "مینگورہ (سوات)"
+      },
+      "province": {
+        "en": "Khyber Pakhtunkhwa",
+        "ur": "خیبر پختونخوا"
+      },
+      "profile": "generic",
+      "lat": 34.7717,
+      "lon": 72.36,
+      "weather_note": null,
+      "electricity_id": "pesco",
+      "gas_id": "sngpl",
+      "portals": {
+        "gas": "https://www.sngpl.com.pk/login.jsp?mdids=85",
+        "echallan": "https://www.pakistan.gov.pk",
+        "vehicle": "https://www.pakistan.gov.pk",
+        "licence": "https://www.pakistan.gov.pk",
+        "token": "https://www.pakistan.gov.pk"
+      },
+      "tagline": {
+        "en": "Switzerland of Pakistan",
+        "ur": "Switzerland of Pakistan"
+      }
+    },
+    {
+      "id": "nowshera",
+      "name": {
+        "en": "Nowshera",
+        "ur": "نوشہرہ"
+      },
+      "province": {
+        "en": "Khyber Pakhtunkhwa",
+        "ur": "خیبر پختونخوا"
+      },
+      "profile": "generic",
+      "lat": 34.0153,
+      "lon": 72.0188,
+      "weather_note": null,
+      "electricity_id": "pesco",
+      "gas_id": "sngpl",
+      "portals": {
+        "gas": "https://www.sngpl.com.pk/login.jsp?mdids=85",
+        "echallan": "https://www.pakistan.gov.pk",
+        "vehicle": "https://www.pakistan.gov.pk",
+        "licence": "https://www.pakistan.gov.pk",
+        "token": "https://www.pakistan.gov.pk"
+      }
+    },
+    {
+      "id": "peshawar",
+      "name": {
+        "en": "Peshawar",
+        "ur": "پشاور"
+      },
+      "province": {
+        "en": "Khyber Pakhtunkhwa",
+        "ur": "خیبر پختونخوا"
+      },
+      "profile": "generic",
+      "lat": 34.0151,
+      "lon": 71.5249,
+      "weather_note": null,
+      "electricity_id": "pesco",
+      "gas_id": "sngpl",
+      "portals": {
+        "gas": "https://www.sngpl.com.pk/login.jsp?mdids=85",
+        "echallan": "https://www.pakistan.gov.pk",
+        "vehicle": "https://www.pakistan.gov.pk",
+        "licence": "https://www.pakistan.gov.pk",
+        "token": "https://www.pakistan.gov.pk"
+      },
+      "tagline": {
+        "en": "City of Flowers",
+        "ur": "City of Flowers"
+      }
+    },
+    {
+      "id": "swabi",
+      "name": {
+        "en": "Swabi",
+        "ur": "صوابی"
+      },
+      "province": {
+        "en": "Khyber Pakhtunkhwa",
+        "ur": "خیبر پختونخوا"
+      },
+      "profile": "generic",
+      "lat": 34.1202,
+      "lon": 72.4698,
+      "weather_note": null,
+      "electricity_id": "pesco",
+      "gas_id": "sngpl",
+      "portals": {
+        "gas": "https://www.sngpl.com.pk/login.jsp?mdids=85",
+        "echallan": "https://www.pakistan.gov.pk",
+        "vehicle": "https://www.pakistan.gov.pk",
+        "licence": "https://www.pakistan.gov.pk",
+        "token": "https://www.pakistan.gov.pk"
+      }
+    },
+    {
+      "id": "timergara",
+      "name": {
+        "en": "Timergara (Dir)",
+        "ur": "تیمرگرہ (دیر)"
+      },
+      "province": {
+        "en": "Khyber Pakhtunkhwa",
+        "ur": "خیبر پختونخوا"
+      },
+      "profile": "generic",
+      "lat": 35.195,
+      "lon": 71.876,
+      "weather_note": null,
+      "electricity_id": "pesco",
+      "gas_id": "sngpl",
+      "portals": {
+        "gas": "https://www.sngpl.com.pk/login.jsp?mdids=85",
+        "echallan": "https://www.pakistan.gov.pk",
+        "vehicle": "https://www.pakistan.gov.pk",
+        "licence": "https://www.pakistan.gov.pk",
+        "token": "https://www.pakistan.gov.pk"
+      }
+    },
+    {
+      "id": "chaman",
+      "name": {
+        "en": "Chaman",
+        "ur": "چمن"
+      },
+      "province": {
+        "en": "Balochistan",
+        "ur": "بلوچستان"
+      },
+      "profile": "generic",
+      "lat": 30.921,
+      "lon": 66.4597,
+      "weather_note": null,
+      "electricity_id": "qesco",
+      "gas_id": "ssgc",
+      "portals": {
+        "gas": "https://viewbill.ssgc.com.pk",
+        "echallan": "https://www.pakistan.gov.pk",
+        "vehicle": "https://www.pakistan.gov.pk",
+        "licence": "https://www.pakistan.gov.pk",
+        "token": "https://www.pakistan.gov.pk"
+      }
+    },
+    {
+      "id": "gwadar",
+      "name": {
+        "en": "Gwadar",
+        "ur": "گوادر"
+      },
+      "province": {
+        "en": "Balochistan",
+        "ur": "بلوچستان"
+      },
+      "profile": "generic",
+      "lat": 25.1264,
+      "lon": 62.3224,
+      "weather_note": null,
+      "electricity_id": "qesco",
+      "gas_id": "ssgc",
+      "portals": {
+        "gas": "https://viewbill.ssgc.com.pk",
+        "echallan": "https://www.pakistan.gov.pk",
+        "vehicle": "https://www.pakistan.gov.pk",
+        "licence": "https://www.pakistan.gov.pk",
+        "token": "https://www.pakistan.gov.pk"
+      },
+      "tagline": {
+        "en": "Gateway to CPEC",
+        "ur": "Gateway to CPEC"
+      }
+    },
+    {
+      "id": "hub",
+      "name": {
+        "en": "Hub",
+        "ur": "حب"
+      },
+      "province": {
+        "en": "Balochistan",
+        "ur": "بلوچستان"
+      },
+      "profile": "generic",
+      "lat": 25.039,
+      "lon": 66.9068,
+      "weather_note": null,
+      "electricity_id": "qesco",
+      "gas_id": "ssgc",
+      "portals": {
+        "gas": "https://viewbill.ssgc.com.pk",
+        "echallan": "https://www.pakistan.gov.pk",
+        "vehicle": "https://www.pakistan.gov.pk",
+        "licence": "https://www.pakistan.gov.pk",
+        "token": "https://www.pakistan.gov.pk"
+      }
+    },
+    {
+      "id": "khuzdar",
+      "name": {
+        "en": "Khuzdar",
+        "ur": "خضدار"
+      },
+      "province": {
+        "en": "Balochistan",
+        "ur": "بلوچستان"
+      },
+      "profile": "generic",
+      "lat": 27.8,
+      "lon": 66.6167,
+      "weather_note": null,
+      "electricity_id": "qesco",
+      "gas_id": "ssgc",
+      "portals": {
+        "gas": "https://viewbill.ssgc.com.pk",
+        "echallan": "https://www.pakistan.gov.pk",
+        "vehicle": "https://www.pakistan.gov.pk",
+        "licence": "https://www.pakistan.gov.pk",
+        "token": "https://www.pakistan.gov.pk"
+      }
+    },
+    {
+      "id": "quetta",
+      "name": {
+        "en": "Quetta",
+        "ur": "کوئٹہ"
+      },
+      "province": {
+        "en": "Balochistan",
+        "ur": "بلوچستان"
+      },
+      "profile": "generic",
+      "lat": 30.1798,
+      "lon": 66.975,
+      "weather_note": null,
+      "electricity_id": "qesco",
+      "gas_id": "ssgc",
+      "portals": {
+        "gas": "https://viewbill.ssgc.com.pk",
+        "echallan": "https://www.pakistan.gov.pk",
+        "vehicle": "https://www.pakistan.gov.pk",
+        "licence": "https://www.pakistan.gov.pk",
+        "token": "https://www.pakistan.gov.pk"
+      },
+      "tagline": {
+        "en": "Fruit Garden of Pakistan",
+        "ur": "Fruit Garden of Pakistan"
+      }
+    },
+    {
+      "id": "sibi",
+      "name": {
+        "en": "Sibi",
+        "ur": "سبی"
+      },
+      "province": {
+        "en": "Balochistan",
+        "ur": "بلوچستان"
+      },
+      "profile": "generic",
+      "lat": 29.543,
+      "lon": 67.877,
+      "weather_note": null,
+      "electricity_id": "qesco",
+      "gas_id": "ssgc",
+      "portals": {
+        "gas": "https://viewbill.ssgc.com.pk",
+        "echallan": "https://www.pakistan.gov.pk",
+        "vehicle": "https://www.pakistan.gov.pk",
+        "licence": "https://www.pakistan.gov.pk",
+        "token": "https://www.pakistan.gov.pk"
+      }
+    },
+    {
+      "id": "turbat",
+      "name": {
+        "en": "Turbat",
+        "ur": "تربت"
+      },
+      "province": {
+        "en": "Balochistan",
+        "ur": "بلوچستان"
+      },
+      "profile": "generic",
+      "lat": 25.991,
+      "lon": 63.071,
+      "weather_note": null,
+      "electricity_id": "qesco",
+      "gas_id": "ssgc",
+      "portals": {
+        "gas": "https://viewbill.ssgc.com.pk",
+        "echallan": "https://www.pakistan.gov.pk",
+        "vehicle": "https://www.pakistan.gov.pk",
+        "licence": "https://www.pakistan.gov.pk",
+        "token": "https://www.pakistan.gov.pk"
+      }
+    },
+    {
+      "id": "zhob",
+      "name": {
+        "en": "Zhob",
+        "ur": "ژوب"
+      },
+      "province": {
+        "en": "Balochistan",
+        "ur": "بلوچستان"
+      },
+      "profile": "generic",
+      "lat": 31.341,
+      "lon": 69.448,
+      "weather_note": null,
+      "electricity_id": "qesco",
+      "gas_id": "ssgc",
+      "portals": {
+        "gas": "https://viewbill.ssgc.com.pk",
+        "echallan": "https://www.pakistan.gov.pk",
+        "vehicle": "https://www.pakistan.gov.pk",
+        "licence": "https://www.pakistan.gov.pk",
+        "token": "https://www.pakistan.gov.pk"
+      }
+    },
+    {
+      "id": "ziarat",
+      "name": {
+        "en": "Ziarat",
+        "ur": "زیارت"
+      },
+      "province": {
+        "en": "Balochistan",
+        "ur": "بلوچستان"
+      },
+      "profile": "generic",
+      "lat": 30.385,
+      "lon": 67.727,
+      "weather_note": null,
+      "electricity_id": "qesco",
+      "gas_id": "ssgc",
+      "portals": {
+        "gas": "https://viewbill.ssgc.com.pk",
+        "echallan": "https://www.pakistan.gov.pk",
+        "vehicle": "https://www.pakistan.gov.pk",
+        "licence": "https://www.pakistan.gov.pk",
+        "token": "https://www.pakistan.gov.pk"
+      },
+      "tagline": {
+        "en": "Land of Junipers",
+        "ur": "Land of Junipers"
+      }
+    },
+    {
+      "id": "islamabad",
+      "name": {
+        "en": "Islamabad",
+        "ur": "اسلام آباد"
+      },
+      "province": {
+        "en": "Islamabad",
+        "ur": "اسلام آباد"
+      },
+      "profile": "generic",
+      "lat": 33.6844,
+      "lon": 73.0479,
+      "weather_note": null,
+      "electricity_id": "iesco",
+      "gas_id": "sngpl",
+      "portals": {
+        "gas": "https://www.sngpl.com.pk/login.jsp?mdids=85",
+        "echallan": "https://www.pakistan.gov.pk",
+        "vehicle": "https://www.pakistan.gov.pk",
+        "licence": "https://www.pakistan.gov.pk",
+        "token": "https://www.pakistan.gov.pk",
+        "rates": "http://amis.pk/Printer.aspx?searchType=1&commodityId=6"
+      },
+      "tagline": {
+        "en": "The Green Capital",
+        "ur": "The Green Capital"
+      }
+    },
+    {
+      "id": "mirpur",
+      "name": {
+        "en": "Mirpur",
+        "ur": "میرپور"
+      },
+      "province": {
+        "en": "Azad Kashmir",
+        "ur": "آزاد کشمیر"
+      },
+      "profile": "generic",
+      "lat": 33.148,
+      "lon": 73.7517,
+      "weather_note": null,
+      "electricity_id": "",
+      "gas_id": "sngpl",
+      "portals": {
+        "gas": "https://www.sngpl.com.pk/login.jsp?mdids=85",
+        "echallan": "https://www.pakistan.gov.pk",
+        "vehicle": "https://www.pakistan.gov.pk",
+        "licence": "https://www.pakistan.gov.pk",
+        "token": "https://www.pakistan.gov.pk"
+      },
+      "tagline": {
+        "en": "Little England",
+        "ur": "Little England"
+      }
+    },
+    {
+      "id": "muzaffarabad",
+      "name": {
+        "en": "Muzaffarabad",
+        "ur": "مظفرآباد"
+      },
+      "province": {
+        "en": "Azad Kashmir",
+        "ur": "آزاد کشمیر"
+      },
+      "profile": "generic",
+      "lat": 34.37,
+      "lon": 73.4711,
+      "weather_note": null,
+      "electricity_id": "",
+      "gas_id": "sngpl",
+      "portals": {
+        "gas": "https://www.sngpl.com.pk/login.jsp?mdids=85",
+        "echallan": "https://www.pakistan.gov.pk",
+        "vehicle": "https://www.pakistan.gov.pk",
+        "licence": "https://www.pakistan.gov.pk",
+        "token": "https://www.pakistan.gov.pk"
+      },
+      "tagline": {
+        "en": "City of Rivers",
+        "ur": "City of Rivers"
+      }
+    },
+    {
+      "id": "rawalakot",
+      "name": {
+        "en": "Rawalakot",
+        "ur": "راولاکوٹ"
+      },
+      "province": {
+        "en": "Azad Kashmir",
+        "ur": "آزاد کشمیر"
+      },
+      "profile": "generic",
+      "lat": 33.8578,
+      "lon": 73.7604,
+      "weather_note": null,
+      "electricity_id": "",
+      "gas_id": "sngpl",
+      "portals": {
+        "gas": "https://www.sngpl.com.pk/login.jsp?mdids=85",
+        "echallan": "https://www.pakistan.gov.pk",
+        "vehicle": "https://www.pakistan.gov.pk",
+        "licence": "https://www.pakistan.gov.pk",
+        "token": "https://www.pakistan.gov.pk"
+      },
+      "tagline": {
+        "en": "Pearl Valley",
+        "ur": "Pearl Valley"
+      }
+    },
+    {
+      "id": "gilgit",
+      "name": {
+        "en": "Gilgit",
+        "ur": "گلگت"
+      },
+      "province": {
+        "en": "Gilgit-Baltistan",
+        "ur": "گلگت بلتستان"
+      },
+      "profile": "generic",
+      "lat": 35.9208,
+      "lon": 74.3144,
+      "weather_note": null,
+      "electricity_id": "",
+      "gas_id": "",
+      "portals": {
+        "gas": "https://www.sngpl.com.pk/login.jsp?mdids=85",
+        "echallan": "https://www.pakistan.gov.pk",
+        "vehicle": "https://www.pakistan.gov.pk",
+        "licence": "https://www.pakistan.gov.pk",
+        "token": "https://www.pakistan.gov.pk"
+      },
+      "tagline": {
+        "en": "Gateway to the Karakoram",
+        "ur": "Gateway to the Karakoram"
+      }
+    },
+    {
+      "id": "hunza",
+      "name": {
+        "en": "Hunza",
+        "ur": "ہنزہ"
+      },
+      "province": {
+        "en": "Gilgit-Baltistan",
+        "ur": "گلگت بلتستان"
+      },
+      "profile": "generic",
+      "lat": 36.3167,
+      "lon": 74.65,
+      "weather_note": null,
+      "electricity_id": "",
+      "gas_id": "",
+      "portals": {
+        "gas": "https://www.sngpl.com.pk/login.jsp?mdids=85",
+        "echallan": "https://www.pakistan.gov.pk",
+        "vehicle": "https://www.pakistan.gov.pk",
+        "licence": "https://www.pakistan.gov.pk",
+        "token": "https://www.pakistan.gov.pk"
+      },
+      "tagline": {
+        "en": "Mountain Paradise",
+        "ur": "Mountain Paradise"
+      }
+    },
+    {
+      "id": "skardu",
+      "name": {
+        "en": "Skardu",
+        "ur": "اسکردو"
+      },
+      "province": {
+        "en": "Gilgit-Baltistan",
+        "ur": "گلگت بلتستان"
+      },
+      "profile": "generic",
+      "lat": 35.2971,
+      "lon": 75.6337,
+      "weather_note": null,
+      "electricity_id": "",
+      "gas_id": "",
+      "portals": {
+        "gas": "https://www.sngpl.com.pk/login.jsp?mdids=85",
+        "echallan": "https://www.pakistan.gov.pk",
+        "vehicle": "https://www.pakistan.gov.pk",
+        "licence": "https://www.pakistan.gov.pk",
+        "token": "https://www.pakistan.gov.pk"
+      },
+      "tagline": {
+        "en": "Gateway to K2",
+        "ur": "Gateway to K2"
+      }
+    },
+    {
+      "id": "punjab-other",
+      "name": {
+        "en": "Other Punjab cities",
+        "ur": "پنجاب کے دیگر شہر"
+      },
+      "province": {
+        "en": "Punjab",
+        "ur": "پنجاب"
+      },
+      "profile": "generic",
+      "lat": 31.5204,
+      "lon": 74.3587,
+      "weather_note": null,
+      "electricity_id": "",
+      "gas_id": "sngpl",
+      "portals": {
+        "gas": "https://www.sngpl.com.pk/login.jsp?mdids=85",
+        "echallan": "https://echallan.psca.gop.pk",
+        "vehicle": "https://mtmis.excise.punjab.gov.pk",
+        "licence": "https://dlims.punjab.gov.pk/verify",
+        "token": "https://excise.punjab.gov.pk",
+        "rates": "http://amis.pk/DistrictCities.aspx"
+      }
+    },
+    {
+      "id": "sindh-other",
+      "name": {
+        "en": "Other Sindh cities",
+        "ur": "سندھ کے دیگر شہر"
+      },
+      "province": {
+        "en": "Sindh",
+        "ur": "سندھ"
+      },
+      "profile": "generic",
+      "lat": 24.8607,
+      "lon": 67.0011,
+      "weather_note": null,
+      "electricity_id": "hesco",
+      "gas_id": "ssgc",
+      "portals": {
+        "gas": "https://www.ssgc.com.pk",
+        "echallan": "https://www.pakistan.gov.pk",
+        "vehicle": "https://www.pakistan.gov.pk",
+        "licence": "https://www.pakistan.gov.pk",
+        "token": "https://www.pakistan.gov.pk"
+      }
+    },
+    {
+      "id": "kpk-other",
+      "name": {
+        "en": "Other KP cities",
+        "ur": "خیبر پختونخوا کے دیگر شہر"
+      },
+      "province": {
+        "en": "Khyber Pakhtunkhwa",
+        "ur": "خیبر پختونخوا"
+      },
+      "profile": "generic",
+      "lat": 34.0151,
+      "lon": 71.5249,
+      "weather_note": null,
+      "electricity_id": "pesco",
+      "gas_id": "sngpl",
+      "portals": {
+        "gas": "https://www.sngpl.com.pk",
+        "echallan": "https://www.pakistan.gov.pk",
+        "vehicle": "https://www.pakistan.gov.pk",
+        "licence": "https://www.pakistan.gov.pk",
+        "token": "https://www.pakistan.gov.pk"
+      }
+    },
+    {
+      "id": "balochistan-other",
+      "name": {
+        "en": "Other Balochistan cities",
+        "ur": "بلوچستان کے دیگر شہر"
+      },
+      "province": {
+        "en": "Balochistan",
+        "ur": "بلوچستان"
+      },
+      "profile": "generic",
+      "lat": 30.1798,
+      "lon": 66.975,
+      "weather_note": null,
+      "electricity_id": "qesco",
+      "gas_id": "ssgc",
+      "portals": {
+        "gas": "https://www.ssgc.com.pk",
+        "echallan": "https://www.pakistan.gov.pk",
+        "vehicle": "https://www.pakistan.gov.pk",
+        "licence": "https://www.pakistan.gov.pk",
+        "token": "https://www.pakistan.gov.pk"
+      }
+    },
+    {
+      "id": "ict-other",
+      "name": {
+        "en": "Islamabad (rural & surroundings)",
+        "ur": "اسلام آباد (دیہی اور قریبی علاقے)"
+      },
+      "province": {
+        "en": "Islamabad",
+        "ur": "اسلام آباد"
+      },
+      "profile": "generic",
+      "lat": 33.6844,
+      "lon": 73.0479,
+      "weather_note": null,
+      "electricity_id": "iesco",
+      "gas_id": "sngpl",
+      "portals": {
+        "gas": "https://www.sngpl.com.pk",
+        "echallan": "https://www.pakistan.gov.pk",
+        "vehicle": "https://www.pakistan.gov.pk",
+        "licence": "https://www.pakistan.gov.pk",
+        "token": "https://www.pakistan.gov.pk",
+        "rates": "http://amis.pk/Printer.aspx?searchType=1&commodityId=6"
+      }
+    },
+    {
+      "id": "ajk-other",
+      "name": {
+        "en": "Other Azad Kashmir cities",
+        "ur": "آزاد کشمیر کے دیگر شہر"
+      },
+      "province": {
+        "en": "Azad Kashmir",
+        "ur": "آزاد کشمیر"
+      },
+      "profile": "generic",
+      "lat": 34.37,
+      "lon": 73.4711,
+      "weather_note": null,
+      "electricity_id": "",
+      "gas_id": "sngpl",
+      "portals": {
+        "gas": "https://www.sngpl.com.pk",
+        "echallan": "https://www.pakistan.gov.pk",
+        "vehicle": "https://www.pakistan.gov.pk",
+        "licence": "https://www.pakistan.gov.pk",
+        "token": "https://www.pakistan.gov.pk"
+      }
+    },
+    {
+      "id": "gb-other",
+      "name": {
+        "en": "Other Gilgit-Baltistan cities",
+        "ur": "گلگت بلتستان کے دیگر شہر"
+      },
+      "province": {
+        "en": "Gilgit-Baltistan",
+        "ur": "گلگت بلتستان"
+      },
+      "profile": "generic",
+      "lat": 35.9208,
+      "lon": 74.3144,
+      "weather_note": null,
+      "electricity_id": "",
+      "gas_id": "",
+      "portals": {
+        "gas": "https://www.sngpl.com.pk",
+        "echallan": "https://www.pakistan.gov.pk",
+        "vehicle": "https://www.pakistan.gov.pk",
+        "licence": "https://www.pakistan.gov.pk",
+        "token": "https://www.pakistan.gov.pk"
+      }
+    }
+  ]
+}

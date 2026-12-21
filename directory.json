@@ -1,21 +1,230 @@
 {
   "schema": 1,
-  "updated": "2026-12-17",
+  "updated": "2026-12-21",
   "services": [
-    { "id": "nadra", "name": { "en": "NADRA (CNIC & passport)", "ur": "نادرا (CNIC اور پاسپورٹ)" }, "category": { "en": "Identity", "ur": "شناخت" }, "url": "https://www.nadra.gov.pk", "description": { "en": "CNIC, B-form and smart card services.", "ur": "CNIC، B-فارم اور اسمارٹ کارڈ کی خدمات۔" } },
-    { "id": "dgip", "name": { "en": "Passport (DG Immigration & Passports)", "ur": "پاسپورٹ (DG امیگریشن اینڈ پاسپورٹس)" }, "category": { "en": "Identity", "ur": "شناخت" }, "url": "https://www.dgip.gov.pk", "description": { "en": "Passport applications and status.", "ur": "پاسپورٹ کی درخواستیں اور اسٹیٹس۔" } },
-    { "id": "fbr", "name": { "en": "FBR (taxes & IRIS)", "ur": "FBR (ٹیکس اور IRIS)" }, "category": { "en": "Tax", "ur": "ٹیکس" }, "url": "https://www.fbr.gov.pk", "description": { "en": "Income tax and filer services.", "ur": "انکم ٹیکس اور فائلر کی خدمات۔" } },
-    { "id": "punjab-excise", "name": { "en": "Punjab Excise & Taxation", "ur": "پنجاب ایکسائز اینڈ ٹیکسیشن" }, "category": { "en": "Vehicles", "ur": "گاڑیاں" }, "url": "https://excise.punjab.gov.pk", "description": { "en": "Vehicle verification, token tax.", "ur": "گاڑی کی تصدیق، ٹوکن ٹیکس۔" } },
-    { "id": "dlims", "name": { "en": "DLIMS Punjab (driving licence)", "ur": "DLIMS پنجاب (ڈرائیونگ لائسنس)" }, "category": { "en": "Vehicles", "ur": "گاڑیاں" }, "url": "https://dlims.punjab.gov.pk", "description": { "en": "Licence verification, new licence and tracking.", "ur": "لائسنس کی تصدیق، نیا لائسنس اور ٹریکنگ۔" } },
-    { "id": "psca", "name": { "en": "PSCA e-challan (Punjab)", "ur": "PSCA ای چالان (پنجاب)" }, "category": { "en": "Vehicles", "ur": "گاڑیاں" }, "url": "https://echallan.psca.gop.pk", "description": { "en": "Camera challan check and payment.", "ur": "کیمرہ چالان چیک اور ادائیگی۔" } },
-    { "id": "pta", "name": { "en": "PTA (telecom complaints)", "ur": "PTA (ٹیلی کام شکایات)" }, "category": { "en": "Telecom", "ur": "ٹیلی کام" }, "url": "https://www.pta.gov.pk", "description": { "en": "Telecom regulator and complaint information.", "ur": "ٹیلی کام ریگولیٹر اور شکایات کی معلومات۔" } },
-    { "id": "ogra", "name": { "en": "OGRA (petroleum prices)", "ur": "OGRA (پیٹرولیم قیمتیں)" }, "category": { "en": "Energy", "ur": "توانائی" }, "url": "https://www.ogra.org.pk", "description": { "en": "Official petroleum regulator and price notifications.", "ur": "سرکاری پیٹرولیم ریگولیٹر اور قیمتوں کے نوٹیفکیشن۔" } },
-    { "id": "nepra", "name": { "en": "NEPRA (electricity tariffs)", "ur": "NEPRA (بجلی کے ٹیرف)" }, "category": { "en": "Energy", "ur": "توانائی" }, "url": "https://nepra.org.pk", "description": { "en": "Electricity regulator, tariffs and complaints.", "ur": "بجلی کا ریگولیٹر، ٹیرف اور شکایات۔" } },
-    { "id": "sbp", "name": { "en": "State Bank of Pakistan", "ur": "اسٹیٹ بینک آف پاکستان" }, "category": { "en": "Finance", "ur": "مالیات" }, "url": "https://www.sbp.org.pk", "description": { "en": "Central bank: rules, consumer information and complaints.", "ur": "مرکزی بینک: قواعد، صارفین کی معلومات اور شکایات۔" } },
-    { "id": "pbs", "name": { "en": "Pakistan Bureau of Statistics", "ur": "ادارہ شماریات پاکستان" }, "category": { "en": "Statistics", "ur": "شماریات" }, "url": "https://www.pbs.gov.pk", "description": { "en": "Official statistics, including weekly price data.", "ur": "سرکاری اعداد و شمار، بشمول ہفتہ وار قیمتیں۔" } },
-    { "id": "pcp", "name": { "en": "Pakistan Citizen Portal", "ur": "پاکستان سٹیزن پورٹل" }, "category": { "en": "Complaints", "ur": "شکایات" }, "url": "https://www.pcp.gov.pk", "description": { "en": "Federal complaints portal.", "ur": "وفاقی شکایات پورٹل۔" } },
-    { "id": "sehat", "name": { "en": "Sehat Sahulat", "ur": "صحت سہولت" }, "category": { "en": "Health", "ur": "صحت" }, "url": "https://sehatsahulat.gov.pk", "description": { "en": "Health insurance programme information.", "ur": "صحت انشورنس پروگرام کی معلومات۔" } },
-    { "id": "ehsaas", "name": { "en": "Ehsaas", "ur": "احساس" }, "category": { "en": "Welfare", "ur": "فلاح" }, "url": "https://ehsaas.gov.pk", "description": { "en": "Social protection programmes.", "ur": "سماجی تحفظ کے پروگرام۔" } },
-    { "id": "punjab-police", "name": { "en": "Punjab Police", "ur": "پنجاب پولیس" }, "category": { "en": "Safety", "ur": "تحفظ" }, "url": "https://www.punjabpolice.gov.pk", "description": { "en": "Police services and public information.", "ur": "پولیس کی خدمات اور عوامی معلومات۔" } }
+    {
+      "id": "nadra",
+      "name": {
+        "en": "NADRA (CNIC & passport)",
+        "ur": "نادرا (CNIC اور پاسپورٹ)"
+      },
+      "category": {
+        "en": "Identity",
+        "ur": "شناخت"
+      },
+      "url": "https://www.nadra.gov.pk",
+      "description": {
+        "en": "CNIC, B-form and smart card services.",
+        "ur": "CNIC، B-فارم اور اسمارٹ کارڈ کی خدمات۔"
+      }
+    },
+    {
+      "id": "dgip",
+      "name": {
+        "en": "Passport (DG Immigration & Passports)",
+        "ur": "پاسپورٹ (DG امیگریشن اینڈ پاسپورٹس)"
+      },
+      "category": {
+        "en": "Identity",
+        "ur": "شناخت"
+      },
+      "url": "https://www.dgip.gov.pk",
+      "description": {
+        "en": "Passport applications and status.",
+        "ur": "پاسپورٹ کی درخواستیں اور اسٹیٹس۔"
+      }
+    },
+    {
+      "id": "fbr",
+      "name": {
+        "en": "FBR (taxes & IRIS)",
+        "ur": "FBR (ٹیکس اور IRIS)"
+      },
+      "category": {
+        "en": "Tax",
+        "ur": "ٹیکس"
+      },
+      "url": "https://www.fbr.gov.pk",
+      "description": {
+        "en": "Income tax and filer services.",
+        "ur": "انکم ٹیکس اور فائلر کی خدمات۔"
+      }
+    },
+    {
+      "id": "punjab-excise",
+      "name": {
+        "en": "Punjab Excise & Taxation",
+        "ur": "پنجاب ایکسائز اینڈ ٹیکسیشن"
+      },
+      "category": {
+        "en": "Vehicles",
+        "ur": "گاڑیاں"
+      },
+      "url": "https://excise.punjab.gov.pk",
+      "description": {
+        "en": "Vehicle verification, token tax.",
+        "ur": "گاڑی کی تصدیق، ٹوکن ٹیکس۔"
+      }
+    },
+    {
+      "id": "dlims",
+      "name": {
+        "en": "DLIMS Punjab (driving licence)",
+        "ur": "DLIMS پنجاب (ڈرائیونگ لائسنس)"
+      },
+      "category": {
+        "en": "Vehicles",
+        "ur": "گاڑیاں"
+      },
+      "url": "https://dlims.punjab.gov.pk",
+      "description": {
+        "en": "Licence verification, new licence and tracking.",
+        "ur": "لائسنس کی تصدیق، نیا لائسنس اور ٹریکنگ۔"
+      }
+    },
+    {
+      "id": "psca",
+      "name": {
+        "en": "PSCA e-challan (Punjab)",
+        "ur": "PSCA ای چالان (پنجاب)"
+      },
+      "category": {
+        "en": "Vehicles",
+        "ur": "گاڑیاں"
+      },
+      "url": "https://echallan.psca.gop.pk",
+      "description": {
+        "en": "Camera challan check and payment.",
+        "ur": "کیمرہ چالان چیک اور ادائیگی۔"
+      }
+    },
+    {
+      "id": "pta",
+      "name": {
+        "en": "PTA (telecom complaints)",
+        "ur": "PTA (ٹیلی کام شکایات)"
+      },
+      "category": {
+        "en": "Telecom",
+        "ur": "ٹیلی کام"
+      },
+      "url": "https://www.pta.gov.pk",
+      "description": {
+        "en": "Telecom regulator and complaint information.",
+        "ur": "ٹیلی کام ریگولیٹر اور شکایات کی معلومات۔"
+      }
+    },
+    {
+      "id": "ogra",
+      "name": {
+        "en": "OGRA (petroleum prices)",
+        "ur": "OGRA (پیٹرولیم قیمتیں)"
+      },
+      "category": {
+        "en": "Energy",
+        "ur": "توانائی"
+      },
+      "url": "https://www.ogra.org.pk",
+      "description": {
+        "en": "Official petroleum regulator and price notifications.",
+        "ur": "سرکاری پیٹرولیم ریگولیٹر اور قیمتوں کے نوٹیفکیشن۔"
+      }
+    },
+    {
+      "id": "nepra",
+      "name": {
+        "en": "NEPRA (electricity tariffs)",
+        "ur": "NEPRA (بجلی کے ٹیرف)"
+      },
+      "category": {
+        "en": "Energy",
+        "ur": "توانائی"
+      },
+      "url": "https://nepra.org.pk",
+      "description": {
+        "en": "Electricity regulator, tariffs and complaints.",
+        "ur": "بجلی کا ریگولیٹر، ٹیرف اور شکایات۔"
+      }
+    },
+    {
+      "id": "sbp",
+      "name": {
+        "en": "State Bank of Pakistan",
+        "ur": "اسٹیٹ بینک آف پاکستان"
+      },
+      "category": {
+        "en": "Finance",
+        "ur": "مالیات"
+      },
+      "url": "https://www.sbp.org.pk",
+      "description": {
+        "en": "Central bank: rules, consumer information and complaints.",
+        "ur": "مرکزی بینک: قواعد، صارفین کی معلومات اور شکایات۔"
+      }
+    },
+    {
+      "id": "pbs",
+      "name": {
+        "en": "Pakistan Bureau of Statistics",
+        "ur": "ادارہ شماریات پاکستان"
+      },
+      "category": {
+        "en": "Statistics",
+        "ur": "شماریات"
+      },
+      "url": "https://www.pbs.gov.pk",
+      "description": {
+        "en": "Official statistics, including weekly price data.",
+        "ur": "سرکاری اعداد و شمار، بشمول ہفتہ وار قیمتیں۔"
+      }
+    },
+    {
+      "id": "pcp",
+      "name": {
+        "en": "Pakistan Citizen Portal",
+        "ur": "پاکستان سٹیزن پورٹل"
+      },
+      "category": {
+        "en": "Complaints",
+        "ur": "شکایات"
+      },
+      "url": "https://www.pcp.gov.pk",
+      "description": {
+        "en": "Federal complaints portal.",
+        "ur": "وفاقی شکایات پورٹل۔"
+      }
+    },
+    {
+      "id": "sehat",
+      "name": {
+        "en": "Sehat Card Plus KP",
+        "ur": "صحت کارڈ پلس"
+      },
+      "category": {
+        "en": "Health",
+        "ur": "صحت"
+      },
+      "url": "https://sehatsahulat.com.pk",
+      "description": {
+        "en": "KP government health insurance — free treatment at panel hospitals.",
+        "ur": "کے پی حکومت کا صحت انشورنس — پینل اسپتالوں میں مفت علاج۔"
+      }
+    },
+    {
+      "id": "ehsaas",
+      "name": {
+        "en": "Ehsaas / BISP",
+        "ur": "احساس / بینظیر انکم سپورٹ"
+      },
+      "category": {
+        "en": "Welfare",
+        "ur": "فلاح"
+      },
+      "url": "https://www.bisp.gov.pk",
+      "description": {
+        "en": "Social protection programmes — 8171 registration and payments.",
+        "ur": "سماجی تحفظ کے پروگرام — 8171 رجسٹریشن اور ادائیگیاں۔"
+      }
+    }
   ]
 }

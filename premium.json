@@ -1,0 +1,28 @@
+{
+  "title": {
+    "en": "Go Premium",
+    "ur": "پریمیم حاصل کریں"
+  },
+  "subtitle": {
+    "en": "Ad-free forever.",
+    "ur": "ہمیشہ کے لیے اشتہارات سے پاک۔"
+  },
+  "badge": {
+    "en": "One-time payment",
+    "ur": "ایک بار ادائیگی"
+  },
+  "features": [
+    {
+      "title": { "en": "Ad-free app", "ur": "اشتہارات سے پاک ایپ" },
+      "body": { "en": "No banners or full-screen ads, ever.", "ur": "کوئی بینر یا فل اسکرین اشتہار نہیں، کبھی بھی۔" }
+    },
+    {
+      "title": { "en": "Future premium features", "ur": "آئندہ پریمیم خصوصیات" },
+      "body": { "en": "Anything we add as premium later is included. No extra payment.", "ur": "جو بھی نئی پریمیم خصوصیت بعد میں آئے گی، وہ شامل ہوگی۔ کوئی اضافی ادائیگی نہیں۔" }
+    },
+    {
+      "title": { "en": "Future updates", "ur": "آئندہ اپ ڈیٹس" },
+      "body": { "en": "Updates to the app stay with your purchase.", "ur": "ایپ کی اپ ڈیٹس آپ کی خریداری کے ساتھ رہیں گی۔" }
+    }
+  ]
+}

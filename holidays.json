@@ -1,17 +1,90 @@
 {
   "schema": 1,
   "updated": "2026-12-17",
-  "note": { "en": "Fixed-date holidays are official. Eid and Ashura dates depend on moon sighting and are estimates until the government notifies them.", "ur": "مقررہ تاریخوں والی تعطیلات سرکاری ہیں۔ عید اور عاشورہ کی تاریخیں چاند کی رویت پر ہیں اور حکومتی نوٹیفکیشن تک تخمینہ ہیں۔" },
+  "note": {
+    "en": "Eid and Ashura dates are estimates until officially notified.",
+    "ur": "عید اور عاشورہ کی تاریخیں سرکاری اعلان تک تخمینہ ہیں۔"
+  },
   "holidays": [
-    { "date": "2026-12-25", "name": { "en": "Quaid-e-Azam Day & Christmas", "ur": "یومِ قائدِ اعظم اور کرسمس" }, "estimated": false },
-    { "date": "2027-02-05", "name": { "en": "Kashmir Solidarity Day", "ur": "یومِ یکجہتیِ کشمیر" }, "estimated": false },
-    { "date": "2027-03-10", "name": { "en": "Eid ul-Fitr (approx., 3 days)", "ur": "عید الفطر (تقریباً، 3 دن)" }, "estimated": true },
-    { "date": "2027-03-23", "name": { "en": "Pakistan Day", "ur": "یومِ پاکستان" }, "estimated": false },
-    { "date": "2027-05-01", "name": { "en": "Labour Day", "ur": "یومِ مزدور" }, "estimated": false },
-    { "date": "2027-05-16", "name": { "en": "Eid ul-Adha (approx., 3 days)", "ur": "عید الاضحیٰ (تقریباً، 3 دن)" }, "estimated": true },
-    { "date": "2027-06-14", "name": { "en": "Ashura (approx., 2 days)", "ur": "عاشورہ (تقریباً، 2 دن)" }, "estimated": true },
-    { "date": "2027-08-14", "name": { "en": "Independence Day", "ur": "یومِ آزادی" }, "estimated": false },
-    { "date": "2027-11-09", "name": { "en": "Iqbal Day", "ur": "یومِ اقبال" }, "estimated": false },
-    { "date": "2027-12-25", "name": { "en": "Quaid-e-Azam Day & Christmas", "ur": "یومِ قائدِ اعظم اور کرسمس" }, "estimated": false }
+    {
+      "date": "2026-12-25",
+      "name": {
+        "en": "Quaid-e-Azam Day & Christmas",
+        "ur": "یومِ قائدِ اعظم اور کرسمس"
+      },
+      "estimated": false
+    },
+    {
+      "date": "2027-02-05",
+      "name": {
+        "en": "Kashmir Solidarity Day",
+        "ur": "یومِ یکجہتیِ کشمیر"
+      },
+      "estimated": false
+    },
+    {
+      "date": "2027-03-10",
+      "name": {
+        "en": "Eid ul-Fitr (approx., 3 days)",
+        "ur": "عید الفطر (تقریباً، 3 دن)"
+      },
+      "estimated": true
+    },
+    {
+      "date": "2027-03-23",
+      "name": {
+        "en": "Pakistan Day",
+        "ur": "یومِ پاکستان"
+      },
+      "estimated": false
+    },
+    {
+      "date": "2027-05-01",
+      "name": {
+        "en": "Labour Day",
+        "ur": "یومِ مزدور"
+      },
+      "estimated": false
+    },
+    {
+      "date": "2027-05-16",
+      "name": {
+        "en": "Eid ul-Adha (approx., 3 days)",
+        "ur": "عید الاضحیٰ (تقریباً، 3 دن)"
+      },
+      "estimated": true
+    },
+    {
+      "date": "2027-06-14",
+      "name": {
+        "en": "Ashura (approx., 2 days)",
+        "ur": "عاشورہ (تقریباً، 2 دن)"
+      },
+      "estimated": true
+    },
+    {
+      "date": "2027-08-14",
+      "name": {
+        "en": "Independence Day",
+        "ur": "یومِ آزادی"
+      },
+      "estimated": false
+    },
+    {
+      "date": "2027-11-09",
+      "name": {
+        "en": "Iqbal Day",
+        "ur": "یومِ اقبال"
+      },
+      "estimated": false
+    },
+    {
+      "date": "2027-12-25",
+      "name": {
+        "en": "Quaid-e-Azam Day & Christmas",
+        "ur": "یومِ قائدِ اعظم اور کرسمس"
+      },
+      "estimated": false
+    }
   ]
 }

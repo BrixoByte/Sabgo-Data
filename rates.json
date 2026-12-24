@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-24T17:14:40Z",
-  "fetched_at": "2026-12-24T17:14:50Z",
+  "updated_at": "2026-12-24T22:49:11Z",
+  "fetched_at": "2026-12-24T22:49:40Z",
   "source": {
     "name": "CROZAX",
     "url": "https://crozax.com",
@@ -10,14 +10,14 @@
   "gold": {
     "unit": "PKR per tola",
     "pkr_per_tola": {
-      "24k": 376772,
-      "22k": 345375,
-      "21k": 329676,
-      "18k": 282579
+      "24k": 377238,
+      "22k": 345801,
+      "21k": 330083,
+      "18k": 282928
     }
   },
   "silver": {
-    "pkr_per_tola": 4416
+    "pkr_per_tola": 4421
   },
   "currency": {
     "usd_interbank": 276.59,

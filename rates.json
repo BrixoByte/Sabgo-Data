@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T17:51:57Z",
-  "fetched_at": "2026-12-31T17:52:15Z",
+  "updated_at": "2026-12-31T23:30:58Z",
+  "fetched_at": "2026-12-31T23:31:13Z",
   "source": {
     "name": "CROZAX",
     "url": "https://crozax.com",
@@ -10,14 +10,14 @@
   "gold": {
     "unit": "PKR per tola",
     "pkr_per_tola": {
-      "24k": 370493,
-      "22k": 339618,
-      "21k": 324181,
-      "18k": 277870
+      "24k": 370921,
+      "22k": 340011,
+      "21k": 324556,
+      "18k": 278191
     }
   },
   "silver": {
-    "pkr_per_tola": 4383
+    "pkr_per_tola": 4382
   },
   "currency": {
     "usd_interbank": 276.47,
@@ -56,9 +56,9 @@
     ]
   },
   "fuel": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "unit": "PKR per litre",
-    "petrol": 306,
-    "diesel": 311
+    "petrol": 308,
+    "diesel": 309
   }
 }
